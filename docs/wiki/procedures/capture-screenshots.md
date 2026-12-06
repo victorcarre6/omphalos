@@ -25,6 +25,11 @@ make screenshots PLAYWRIGHT_PYTHON=/path/to/playwright-venv/bin/python
 - Pre-collects the `status` and `docker` snapshots once, then serves `dist/` on `127.0.0.1` with a random port[^s1].
 - Chromium at 1440×900, full page, theme set through `localStorage['omphalos-theme']` before load, tabs clicked by their `tab` role: 5 views × 2 themes into `docs/screenshots/<view>-<theme>.png`[^s1].
 
+# Adding an example entry
+- Every `health_url` (or `url` when no probe is set) of a new example service or MCP server needs an exact key in the fixture URL table; any other address is refused and renders as down[^s1].
+- An example service icon must be a versioned file under `public/service-icons/`, never a `*.local.*` logo: `tests/tdd/test_server.py` enforces it. New glyphs go in `THIRD_PARTY_NOTICES.md`.
+- Only the views whose content changed need committing: the footer timestamp alone makes every PNG differ by a few hundred pixels (`compare -metric AE`).
+
 # Checks
 Two runs give the same file list. Rendered texts can be extracted the same way and grepped for real host names or addresses; only `example.lan`, `192.0.2.0/24` and `127.0.0.1` should appear.
 

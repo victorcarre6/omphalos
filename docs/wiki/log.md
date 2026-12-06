@@ -12,3 +12,4 @@
 - **Creation** [Capture the screenshots](/procedures/capture-screenshots.md)
 - **Creation** [Deploy](/procedures/deploy.md)
 - **Update** [Configuration](/components/configuration.md): favicon override `public/favicon.local.svg`
+- **Update** [Capture the screenshots](/procedures/capture-screenshots.md): adding an example entry (fixture key, versioned icon, timestamp-only diffs)
