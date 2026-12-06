@@ -55,3 +55,237 @@ state = "declared"
 transport = "http"
 url = "http://192.0.2.10:8766/mcp"
 health_url = "http://192.0.2.10:8766/health"
+
+[[mcps]]
+id = "webcrawler-mcp"
+name = "Webcrawler"
+purpose = "Recherche web, lecture de pages et synthèse par un LLM local."
+detail = "Enveloppe une pile SearXNG + Firecrawl + Ollama ; l'inférence tourne sur le poste de travail."
+host = "server"
+state = "deployed"
+transport = "http"
+url = "http://crawler.example.lan:3002/mcp"
+health_url = "http://crawler.example.lan:3002/mcp/health"
+repository = "mcps/webcrawler"
+service_url = "http://crawler.example.lan:3002/recherche/"
+service_label = "Interface Webcrawler"
+notes = [
+  "La lecture est sérialisée : des appels parallèles se mettent en file.",
+  "Poste de travail éteint : seule la synthèse est perdue, recherche, lecture et crawl continuent.",
+]
+
+[[mcps.health_keys]]
+key = "searxng"
+label = "SearXNG"
+critical = true
+
+[[mcps.health_keys]]
+key = "firecrawl"
+label = "Firecrawl"
+critical = true
+
+[[mcps.health_keys]]
+key = "ollama"
+label = "Ollama"
+critical = false
+
+[[mcps.facts]]
+key = "model"
+label = "Modèle"
+
+[[mcps.tools]]
+name = "web_search"
+summary = "Cherche sur le web : titre, URL, extrait et moteur, sans lire les pages."
+detail = "Passe par SearXNG, seule voie vers les catégories news, images ou science."
+duration = "≈ 1s"
+
+[[mcps.tools.params]]
+name = "query"
+type = "string"
+required = true
+description = "Mots-clés ou phrase à chercher."
+
+[[mcps.tools.params]]
+name = "category"
+type = "string"
+default = "general"
+description = "general, news, images, videos, science ou it."
+
+[[mcps.tools.params]]
+name = "limit"
+type = "integer"
+default = "10"
+description = "Nombre de résultats, 1 à 50."
+
+[[mcps.tools]]
+name = "read_page"
+summary = "Lit une page et la rend en Markdown."
+detail = "À utiliser après web_search pour lire un résultat précis."
+duration = "≈ 7s"
+
+[[mcps.tools.params]]
+name = "url"
+type = "string"
+required = true
+description = "URL absolue de la page."
+
+[[mcps.tools.params]]
+name = "max_chars"
+type = "integer"
+default = "6000"
+description = "Longueur maximale rendue ; le reste est coupé."
+
+[[mcps.tools]]
+name = "crawl_site"
+summary = "Récolte plusieurs pages d'un même site en suivant ses liens."
+detail = "Long : environ sept secondes par page. Préférer read_page quand une seule page suffit."
+duration = "≈ 7s/page"
+
+[[mcps.tools.params]]
+name = "url"
+type = "string"
+required = true
+description = "URL absolue de la page de départ."
+
+[[mcps.tools.params]]
+name = "pages"
+type = "integer"
+default = "20"
+description = "Nombre de pages à récolter, 1 à 100."
+
+[[mcps.tools]]
+name = "summarize"
+summary = "Lit des pages puis répond à une question, sources citées entre crochets."
+detail = "Dépend du LLM local : vérifier check_services en cas d'échec."
+duration = "≈ 8s/page"
+
+[[mcps.tools.params]]
+name = "question"
+type = "string"
+required = true
+description = "Question à laquelle la synthèse répond."
+
+[[mcps.tools.params]]
+name = "urls"
+type = "string[]"
+required = true
+description = "Pages à lire puis synthétiser, 1 à 10."
+
+[[mcps.tools]]
+name = "check_services"
+summary = "État de SearXNG, Firecrawl et Ollama."
+detail = "Distingue une panne de la pile d'une erreur d'appel."
+duration = "instant"
+params = []
+
+[[mcps]]
+id = "argos-mcp"
+name = "Argos"
+purpose = "Recherche RAG dans les articles de veille collectés par RSS."
+detail = "Index vectoriel local des articles, mis à jour à chaque collecte."
+host = "server"
+state = "deployed"
+transport = "http"
+url = "http://192.0.2.10:1207/mcp"
+health_url = "http://192.0.2.10:1207/mcp/health"
+repository = "argos"
+service_url = "http://192.0.2.10:1207"
+service_label = "Interface Argos"
+notes = [
+  "Un index vert ne garantit pas une collecte récente : comparer le compteur d'articles d'un relevé à l'autre.",
+]
+
+[mcps.expect]
+status = "ok"
+
+[[mcps.health_keys]]
+key = "index"
+label = "Index"
+critical = true
+
+[[mcps.facts]]
+key = "articles"
+label = "Articles"
+
+[[mcps.facts]]
+key = "feeds"
+label = "Flux"
+
+[[mcps.tools]]
+name = "search_articles"
+summary = "Recherche sémantique dans les articles : k plus proches passages, sources citées."
+
+[[mcps.tools.params]]
+name = "query"
+type = "string"
+required = true
+description = "Question ou mots-clés en langage naturel."
+
+[[mcps.tools.params]]
+name = "since"
+type = "string"
+default = "—"
+description = "Date ISO de début ; vide = toute la collection."
+
+[[mcps.tools.params]]
+name = "k"
+type = "integer"
+default = "8"
+description = "Nombre de passages retournés."
+
+[[mcps.tools]]
+name = "latest_digest"
+summary = "Synthèse des articles collectés depuis le dernier relevé, par thème."
+
+[[mcps.tools.params]]
+name = "topic"
+type = "string"
+default = "ia"
+description = "ia ou cyber."
+
+[[mcps]]
+id = "alexandria-mcp"
+name = "Alexandria"
+purpose = "Agents de recherche bibliographique : articles, métadonnées et synthèse sourcée."
+host = "workstation"
+state = "deployed"
+transport = "stdio"
+repository = "alexandria"
+service_url = "http://192.0.2.20:1111"
+service_label = "Interface Alexandria"
+notes = [
+  "Lancé à côté de l'agent en stdio : aucune adresse à sonder, la pastille reste inconnue.",
+]
+
+[[mcps.tools]]
+name = "search_papers"
+summary = "Cherche des articles scientifiques : titre, auteurs, année, DOI et résumé."
+
+[[mcps.tools.params]]
+name = "query"
+type = "string"
+required = true
+description = "Sujet ou mots-clés."
+
+[[mcps.tools.params]]
+name = "year_from"
+type = "integer"
+default = "—"
+description = "Année minimale de publication."
+
+[[mcps.tools]]
+name = "review_topic"
+summary = "Lance un agent de revue : lit les articles retenus et rend une synthèse sourcée."
+duration = "≈ 2 min"
+
+[[mcps.tools.params]]
+name = "question"
+type = "string"
+required = true
+description = "Question de recherche."
+
+[[mcps.tools.params]]
+name = "papers"
+type = "integer"
+default = "10"
+description = "Nombre d'articles lus."

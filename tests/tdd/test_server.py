@@ -21,6 +21,10 @@ class ConfigTests(unittest.TestCase):
         self.assertEqual(services["wiki"].health_url, "http://wiki.example.lan:8080/health")
         self.assertEqual(services["wiki"].favicon_url, "/service-icons/book-open.svg")
         self.assertEqual(services["notebook"].health_url, "http://192.0.2.10:8888")  # repli sur url
+        self.assertEqual(
+            sorted(services),
+            ["alexandria", "argos", "notebook", "trace-viewer", "unsloth-studio", "webcrawler", "wiki"],
+        )
 
     def test_example_icons_are_published_files(self) -> None:
         root = Path(__file__).parents[2]

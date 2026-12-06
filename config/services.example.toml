@@ -21,3 +21,46 @@ role = "Calcul interactif"
 category = "Outils"
 url = "http://192.0.2.10:8888"
 favicon_url = "/service-icons/trace_viewer.svg"
+
+[[services]]
+id = "webcrawler"
+name = "Webcrawler"
+role = "Recherche, lecture et crawl de pages, synthèse par un LLM local"
+category = "Recherche"
+url = "http://crawler.example.lan:3002/recherche/"
+health_url = "http://crawler.example.lan:3002/recherche/api/health"
+favicon_url = "/service-icons/webcrawler.svg"
+
+[[services]]
+id = "argos"
+name = "Argos"
+role = "Veille technique RSS et RAG local"
+category = "Veille"
+url = "http://192.0.2.10:1207"
+health_url = "http://192.0.2.10:1207/api/health"
+favicon_url = "/service-icons/rss.svg"
+
+[[services]]
+id = "alexandria"
+name = "Alexandria"
+role = "Veille bibliographique et agents de recherche"
+category = "Veille"
+url = "http://192.0.2.20:1111"
+health_url = "http://192.0.2.20:1111/health"
+favicon_url = "/service-icons/library-big.svg"
+
+[[services]]
+id = "unsloth-studio"
+name = "Unsloth Studio"
+role = "Fine-tuning et service de modèles locaux"
+category = "Inférence"
+url = "http://192.0.2.20:8889"
+favicon_url = "/service-icons/sparkles.svg"
+
+[[services]]
+id = "trace-viewer"
+name = "Trace viewer"
+role = "Visualisation de traces d'agents"
+category = "Observabilité"
+url = "http://192.0.2.10:1337"
+favicon_url = "/service-icons/trace_viewer.svg"

@@ -10,6 +10,9 @@ The favicon and the service glyphs are icons from [Lucide](https://lucide.dev), 
 |---|---|
 | `public/favicon.svg` | `orbit` |
 | `public/service-icons/book-open.svg` | `book-open` |
+| `public/service-icons/library-big.svg` | `library-big` |
+| `public/service-icons/rss.svg` | `rss` |
+| `public/service-icons/sparkles.svg` | `sparkles` |
 | `public/service-icons/trace_viewer.svg` | `route` |
 | `public/service-icons/webcrawler.svg` | `scan-search` |
 

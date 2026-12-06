@@ -27,12 +27,17 @@ class CatalogueTests(unittest.TestCase):
         path = Path(__file__).parents[2] / "config" / "mcps.example.toml"
         servers = {server.id: server for server in load_mcps(path)}
 
-        self.assertEqual(sorted(servers), ["notes-mcp", "search-mcp"])
+        self.assertEqual(
+            sorted(servers),
+            ["alexandria-mcp", "argos-mcp", "notes-mcp", "search-mcp", "webcrawler-mcp"],
+        )
         self.assertEqual(servers["search-mcp"].health_url, "http://search.example.lan:8765/health")
         self.assertEqual(len(servers["search-mcp"].tools), 1)
         self.assertEqual(servers["search-mcp"].state, "deployed")
         # serveur catalogué mais jamais démarré : déclaré, pas déployé
         self.assertEqual(servers["notes-mcp"].state, "declared")
+        # serveur stdio : catalogué sans sonde
+        self.assertEqual(servers["alexandria-mcp"].transport, "stdio")
 
     def test_example_optional_dependency(self) -> None:
         path = Path(__file__).parents[2] / "config" / "mcps.example.toml"
