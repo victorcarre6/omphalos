@@ -89,6 +89,17 @@ RESPONSES = {
     "http://search.example.lan:8765/health": (200, {"status": "ok", "index": True, "cache": False, "documents": 1284}),
     "http://host.docker.internal:8766/metrics/workstation": (200, server._local_agent_metrics(WORKSTATION)),
     "http://kiosk.example.lan/status": (200, {"view": "live"}),
+    "http://crawler.example.lan:3002/recherche/api/health": (200, {"status": "ok"}),
+    "http://192.0.2.10:1207/api/health": (200, {"status": "ok"}),
+    "http://192.0.2.20:1111/health": (200, {"status": "ok"}),
+    "http://192.0.2.20:8889": (200, {"status": "ok"}),
+    "http://192.0.2.10:1337": (200, {"status": "ok"}),
+    # LLM local éteint : dépendance optionnelle perdue, serveur dégradé
+    "http://crawler.example.lan:3002/mcp/health": (
+        200,
+        {"status": "ok", "searxng": True, "firecrawl": True, "ollama": False, "model": "qwen3:8b"},
+    ),
+    "http://192.0.2.10:1207/mcp/health": (200, {"status": "ok", "index": True, "articles": 4821, "feeds": 63}),
 }
 
 
