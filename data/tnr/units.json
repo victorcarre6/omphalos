@@ -1,0 +1,3772 @@
+[
+ {
+  "id": "fastfetch-0-0",
+  "input": {
+   "nvidia": "0, 88, 8192, 7785\n",
+   "payload": [
+    {
+     "result": {
+      "hostName": "delta.example.lan"
+     },
+     "type": "Title"
+    },
+    {
+     "result": {
+      "prettyName": "Example Linux 1.0"
+     },
+     "type": "OS"
+    },
+    {
+     "result": {
+      "name": "Box 3",
+      "vendor": "Example",
+      "version": "1"
+     },
+     "type": "Host"
+    },
+    {
+     "result": {
+      "architecture": "x86_64",
+      "release": "6.1.0-example"
+     },
+     "type": "Kernel"
+    },
+    {
+     "result": {
+      "uptime": 107485929
+     },
+     "type": "Uptime"
+    },
+    {
+     "result": {
+      "cores": {
+       "logical": 8,
+       "physical": 4
+      },
+      "cpu": "Example CPU",
+      "temperature": 63
+     },
+     "type": "CPU"
+    },
+    {
+     "result": [
+      83.4,
+      20.4,
+      17.6,
+      64.3
+     ],
+     "type": "CPUUsage"
+    },
+    {
+     "result": [
+      7.04,
+      2.97,
+      0.61
+     ],
+     "type": "Loadavg"
+    },
+    {
+     "result": [
+      {
+       "coreUsage": null,
+       "driver": "550.0",
+       "index": 0,
+       "memory": {
+        "dedicated": {
+         "total": 8589934592,
+         "used": 1073741824
+        }
+       },
+       "name": "Example GPU",
+       "temperature": 50,
+       "vendor": "NVIDIA"
+      }
+     ],
+     "type": "GPU"
+    },
+    {
+     "result": {
+      "total": 8589934592,
+      "used": 3433973127
+     },
+     "type": "Memory"
+    },
+    {
+     "result": [
+      {
+       "total": 2147483648,
+       "used": 798926857
+      }
+     ],
+     "type": "Swap"
+    },
+    {
+     "result": [
+      {
+       "bytes": {
+        "available": 137438953472,
+        "total": 274877906944,
+        "used": 137438953472
+       },
+       "filesystem": "ext4",
+       "mountFrom": "/dev/sda1",
+       "mountpoint": "/",
+       "volumeType": [
+        "Regular"
+       ]
+      },
+      {
+       "bytes": {
+        "available": 0,
+        "total": 1,
+        "used": 1
+       },
+       "filesystem": "vfat",
+       "mountFrom": "/dev/sda0",
+       "mountpoint": "/boot",
+       "volumeType": [
+        "Hidden"
+       ]
+      }
+     ],
+     "type": "Disk"
+    },
+    {
+     "result": [
+      {
+       "capacity": 28,
+       "modelName": "Example Cell",
+       "status": "AC Connected, Charging"
+      }
+     ],
+     "type": "Battery"
+    }
+   ]
+  },
+  "source": "fastfetch",
+  "state": "ok"
+ },
+ {
+  "id": "fastfetch-0-1",
+  "input": {
+   "nvidia": "0, 75, 8192, 1636\n",
+   "payload": [
+    {
+     "result": {
+      "hostName": "delta.example.lan"
+     },
+     "type": "Title"
+    },
+    {
+     "result": {
+      "prettyName": "Example Linux 1.0"
+     },
+     "type": "OS"
+    },
+    {
+     "result": {
+      "name": "Box 7",
+      "vendor": "Example",
+      "version": "1"
+     },
+     "type": "Host"
+    },
+    {
+     "result": {
+      "architecture": "x86_64",
+      "release": "6.1.0-example"
+     },
+     "type": "Kernel"
+    },
+    {
+     "result": {
+      "uptime": 210682815
+     },
+     "type": "Uptime"
+    },
+    {
+     "result": {
+      "cores": {
+       "logical": 8,
+       "physical": 4
+      },
+      "cpu": "Example CPU",
+      "temperature": 30
+     },
+     "type": "CPU"
+    },
+    {
+     "result": [
+      56.5,
+      89.3,
+      78.5,
+      49.9
+     ],
+     "type": "CPUUsage"
+    },
+    {
+     "result": [
+      4.58,
+      1.6,
+      7.89
+     ],
+     "type": "Loadavg"
+    },
+    {
+     "result": [
+      {
+       "coreUsage": null,
+       "driver": "550.0",
+       "index": 0,
+       "memory": {
+        "dedicated": {
+         "total": 8589934592,
+         "used": 1073741824
+        }
+       },
+       "name": "Example GPU",
+       "temperature": 50,
+       "vendor": "NVIDIA"
+      }
+     ],
+     "type": "GPU"
+    },
+    {
+     "result": {
+      "total": 8589934592,
+      "used": 4271224401
+     },
+     "type": "Memory"
+    },
+    {
+     "result": [
+      {
+       "total": 2147483648,
+       "used": 564767328
+      }
+     ],
+     "type": "Swap"
+    },
+    {
+     "result": [
+      {
+       "bytes": {
+        "available": 549755813888,
+        "total": 1099511627776,
+        "used": 549755813888
+       },
+       "filesystem": "ext4",
+       "mountFrom": "/dev/sda1",
+       "mountpoint": "/",
+       "volumeType": [
+        "Regular"
+       ]
+      },
+      {
+       "bytes": {
+        "available": 0,
+        "total": 1,
+        "used": 1
+       },
+       "filesystem": "vfat",
+       "mountFrom": "/dev/sda0",
+       "mountpoint": "/boot",
+       "volumeType": [
+        "Hidden"
+       ]
+      }
+     ],
+     "type": "Disk"
+    },
+    {
+     "result": [
+      {
+       "capacity": 78,
+       "modelName": "Example Cell",
+       "status": "AC Connected, Charging"
+      }
+     ],
+     "type": "Battery"
+    }
+   ]
+  },
+  "source": "fastfetch",
+  "state": "ok"
+ },
+ {
+  "id": "fastfetch-0-2",
+  "input": {
+   "nvidia": "0, 29, 8192, 6822\n",
+   "payload": [
+    {
+     "result": {
+      "hostName": "delta.example.lan"
+     },
+     "type": "Title"
+    },
+    {
+     "result": {
+      "prettyName": "Example Linux 1.0"
+     },
+     "type": "OS"
+    },
+    {
+     "result": {
+      "name": "Box 3",
+      "vendor": "Example",
+      "version": "1"
+     },
+     "type": "Host"
+    },
+    {
+     "result": {
+      "architecture": "x86_64",
+      "release": "6.1.0-example"
+     },
+     "type": "Kernel"
+    },
+    {
+     "result": {
+      "uptime": 16364295
+     },
+     "type": "Uptime"
+    },
+    {
+     "result": {
+      "cores": {
+       "logical": 8,
+       "physical": 4
+      },
+      "cpu": "Example CPU",
+      "temperature": 74
+     },
+     "type": "CPU"
+    },
+    {
+     "result": [
+      77.7,
+      5.3,
+      24.2,
+      48.2
+     ],
+     "type": "CPUUsage"
+    },
+    {
+     "result": [
+      2.24,
+      3.89,
+      7.4
+     ],
+     "type": "Loadavg"
+    },
+    {
+     "result": [
+      {
+       "coreUsage": null,
+       "driver": "550.0",
+       "index": 0,
+       "memory": {
+        "dedicated": {
+         "total": 8589934592,
+         "used": 1073741824
+        }
+       },
+       "name": "Example GPU",
+       "temperature": 50,
+       "vendor": "NVIDIA"
+      }
+     ],
+     "type": "GPU"
+    },
+    {
+     "result": {
+      "total": 17179869184,
+      "used": 10584350522
+     },
+     "type": "Memory"
+    },
+    {
+     "result": [
+      {
+       "total": 2147483648,
+       "used": 2242168
+      }
+     ],
+     "type": "Swap"
+    },
+    {
+     "result": [
+      {
+       "bytes": {
+        "available": 137438953472,
+        "total": 274877906944,
+        "used": 137438953472
+       },
+       "filesystem": "ext4",
+       "mountFrom": "/dev/sda1",
+       "mountpoint": "/",
+       "volumeType": [
+        "Regular"
+       ]
+      },
+      {
+       "bytes": {
+        "available": 0,
+        "total": 1,
+        "used": 1
+       },
+       "filesystem": "vfat",
+       "mountFrom": "/dev/sda0",
+       "mountpoint": "/boot",
+       "volumeType": [
+        "Hidden"
+       ]
+      }
+     ],
+     "type": "Disk"
+    },
+    {
+     "result": [
+      {
+       "capacity": 100,
+       "modelName": "Example Cell",
+       "status": "AC Connected, Charging"
+      }
+     ],
+     "type": "Battery"
+    }
+   ]
+  },
+  "source": "fastfetch",
+  "state": "ok"
+ },
+ {
+  "id": "fastfetch-1-0",
+  "input": {
+   "nvidia": "garbage line\n",
+   "payload": [
+    {
+     "result": {
+      "hostName": "charlie.example.lan"
+     },
+     "type": "Title"
+    },
+    {
+     "result": {
+      "prettyName": "Example Linux 1.0"
+     },
+     "type": "OS"
+    },
+    {
+     "result": {
+      "name": "Box 3",
+      "vendor": "Example",
+      "version": "1"
+     },
+     "type": "Host"
+    },
+    {
+     "result": {
+      "architecture": "x86_64",
+      "release": "6.1.0-example"
+     },
+     "type": "Kernel"
+    },
+    {
+     "result": {
+      "uptime": 257534003
+     },
+     "type": "Uptime"
+    },
+    {
+     "result": {
+      "cores": {
+       "logical": 8,
+       "physical": 4
+      },
+      "cpu": "Example CPU",
+      "temperature": 73
+     },
+     "type": "CPU"
+    },
+    {
+     "result": [
+      94.6,
+      12.3,
+      68.2,
+      9.8
+     ],
+     "type": "CPUUsage"
+    },
+    {
+     "result": [
+      7.21,
+      7.99,
+      5.0
+     ],
+     "type": "Loadavg"
+    },
+    {
+     "result": [
+      {
+       "coreUsage": null,
+       "driver": "550.0",
+       "index": 0,
+       "memory": {
+        "shared": {
+         "total": 2147483648,
+         "used": 1073741824
+        }
+       },
+       "name": "Example GPU",
+       "temperature": 50,
+       "vendor": "NVIDIA"
+      }
+     ],
+     "type": "GPU"
+    },
+    {
+     "error": "module failed",
+     "type": "Memory"
+    },
+    {
+     "result": [
+      {
+       "total": 2147483648,
+       "used": 293620415
+      }
+     ],
+     "type": "Swap"
+    },
+    {
+     "result": [
+      {
+       "bytes": {
+        "available": 274877906944,
+        "total": 549755813888,
+        "used": 274877906944
+       },
+       "filesystem": "ext4",
+       "mountFrom": "/dev/sda1",
+       "mountpoint": "/",
+       "volumeType": [
+        "Regular"
+       ]
+      },
+      {
+       "bytes": {
+        "available": 0,
+        "total": 1,
+        "used": 1
+       },
+       "filesystem": "vfat",
+       "mountFrom": "/dev/sda0",
+       "mountpoint": "/boot",
+       "volumeType": [
+        "Hidden"
+       ]
+      }
+     ],
+     "type": "Disk"
+    },
+    {
+     "result": [
+      {
+       "capacity": 85,
+       "modelName": "Example Cell",
+       "status": "AC Connected, Charging"
+      }
+     ],
+     "type": "Battery"
+    }
+   ]
+  },
+  "source": "fastfetch",
+  "state": "dégradé"
+ },
+ {
+  "id": "fastfetch-1-1",
+  "input": {
+   "nvidia": "garbage line\n",
+   "payload": [
+    {
+     "result": {
+      "hostName": "charlie.example.lan"
+     },
+     "type": "Title"
+    },
+    {
+     "result": {
+      "prettyName": "Example Linux 1.0"
+     },
+     "type": "OS"
+    },
+    {
+     "result": {
+      "name": "Box 4",
+      "vendor": "Example",
+      "version": "1"
+     },
+     "type": "Host"
+    },
+    {
+     "result": {
+      "architecture": "x86_64",
+      "release": "6.1.0-example"
+     },
+     "type": "Kernel"
+    },
+    {
+     "result": {
+      "uptime": 442502576
+     },
+     "type": "Uptime"
+    },
+    {
+     "result": {
+      "cores": {
+       "logical": 8,
+       "physical": 4
+      },
+      "cpu": "Example CPU",
+      "temperature": 47
+     },
+     "type": "CPU"
+    },
+    {
+     "result": [
+      55.9,
+      24.3,
+      27.9,
+      16.7
+     ],
+     "type": "CPUUsage"
+    },
+    {
+     "result": [
+      1.49,
+      3.33,
+      4.09
+     ],
+     "type": "Loadavg"
+    },
+    {
+     "result": [
+      {
+       "coreUsage": null,
+       "driver": "550.0",
+       "index": 0,
+       "memory": {
+        "shared": {
+         "total": 2147483648,
+         "used": 1073741824
+        }
+       },
+       "name": "Example GPU",
+       "temperature": 50,
+       "vendor": "NVIDIA"
+      }
+     ],
+     "type": "GPU"
+    },
+    {
+     "error": "module failed",
+     "type": "Memory"
+    },
+    {
+     "result": [
+      {
+       "total": 2147483648,
+       "used": 735105017
+      }
+     ],
+     "type": "Swap"
+    },
+    {
+     "result": [
+      {
+       "bytes": {
+        "available": 137438953472,
+        "total": 274877906944,
+        "used": 137438953472
+       },
+       "filesystem": "ext4",
+       "mountFrom": "/dev/sda1",
+       "mountpoint": "/",
+       "volumeType": [
+        "Regular"
+       ]
+      },
+      {
+       "bytes": {
+        "available": 0,
+        "total": 1,
+        "used": 1
+       },
+       "filesystem": "vfat",
+       "mountFrom": "/dev/sda0",
+       "mountpoint": "/boot",
+       "volumeType": [
+        "Hidden"
+       ]
+      }
+     ],
+     "type": "Disk"
+    },
+    {
+     "result": [
+      {
+       "capacity": 44,
+       "modelName": "Example Cell",
+       "status": "AC Connected, Charging"
+      }
+     ],
+     "type": "Battery"
+    }
+   ]
+  },
+  "source": "fastfetch",
+  "state": "dégradé"
+ },
+ {
+  "id": "fastfetch-1-2",
+  "input": {
+   "nvidia": "garbage line\n",
+   "payload": [
+    {
+     "result": {
+      "hostName": "echo.example.lan"
+     },
+     "type": "Title"
+    },
+    {
+     "result": {
+      "prettyName": "Example Linux 1.0"
+     },
+     "type": "OS"
+    },
+    {
+     "result": {
+      "name": "Box 9",
+      "vendor": "Example",
+      "version": "1"
+     },
+     "type": "Host"
+    },
+    {
+     "result": {
+      "architecture": "x86_64",
+      "release": "6.1.0-example"
+     },
+     "type": "Kernel"
+    },
+    {
+     "result": {
+      "uptime": 443658380
+     },
+     "type": "Uptime"
+    },
+    {
+     "result": {
+      "cores": {
+       "logical": 8,
+       "physical": 4
+      },
+      "cpu": "Example CPU",
+      "temperature": 54
+     },
+     "type": "CPU"
+    },
+    {
+     "result": [
+      72.6,
+      43.1,
+      42.0,
+      68.7
+     ],
+     "type": "CPUUsage"
+    },
+    {
+     "result": [
+      3.39,
+      7.28,
+      7.27
+     ],
+     "type": "Loadavg"
+    },
+    {
+     "result": [
+      {
+       "coreUsage": null,
+       "driver": "550.0",
+       "index": 0,
+       "memory": {
+        "shared": {
+         "total": 2147483648,
+         "used": 1073741824
+        }
+       },
+       "name": "Example GPU",
+       "temperature": 50,
+       "vendor": "NVIDIA"
+      }
+     ],
+     "type": "GPU"
+    },
+    {
+     "error": "module failed",
+     "type": "Memory"
+    },
+    {
+     "result": [
+      {
+       "total": 2147483648,
+       "used": 163754674
+      }
+     ],
+     "type": "Swap"
+    },
+    {
+     "result": [
+      {
+       "bytes": {
+        "available": 137438953472,
+        "total": 274877906944,
+        "used": 137438953472
+       },
+       "filesystem": "ext4",
+       "mountFrom": "/dev/sda1",
+       "mountpoint": "/",
+       "volumeType": [
+        "Regular"
+       ]
+      },
+      {
+       "bytes": {
+        "available": 0,
+        "total": 1,
+        "used": 1
+       },
+       "filesystem": "vfat",
+       "mountFrom": "/dev/sda0",
+       "mountpoint": "/boot",
+       "volumeType": [
+        "Hidden"
+       ]
+      }
+     ],
+     "type": "Disk"
+    },
+    {
+     "result": [
+      {
+       "capacity": 68,
+       "modelName": "Example Cell",
+       "status": "AC Connected, Charging"
+      }
+     ],
+     "type": "Battery"
+    }
+   ]
+  },
+  "source": "fastfetch",
+  "state": "dégradé"
+ },
+ {
+  "id": "fastfetch-2-0",
+  "input": {
+   "nvidia": "",
+   "payload": []
+  },
+  "source": "fastfetch",
+  "state": "hors ligne"
+ },
+ {
+  "id": "fastfetch-2-1",
+  "input": {
+   "nvidia": "",
+   "payload": []
+  },
+  "source": "fastfetch",
+  "state": "hors ligne"
+ },
+ {
+  "id": "fastfetch-2-2",
+  "input": {
+   "nvidia": "",
+   "payload": []
+  },
+  "source": "fastfetch",
+  "state": "hors ligne"
+ },
+ {
+  "id": "fastfetch-3-0",
+  "input": {
+   "nvidia": "0, x, 1, 2\n0, 1, 2\n",
+   "payload": [
+    {
+     "result": {
+      "hostName": "alpha.example.lan"
+     },
+     "type": "Title"
+    },
+    {
+     "result": {
+      "prettyName": "Example Linux 1.0"
+     },
+     "type": "OS"
+    },
+    {
+     "result": {
+      "name": "Box 4",
+      "vendor": "Example",
+      "version": "1"
+     },
+     "type": "Host"
+    },
+    {
+     "result": {
+      "architecture": "x86_64",
+      "release": "6.1.0-example"
+     },
+     "type": "Kernel"
+    },
+    {
+     "result": {
+      "uptime": 856865841
+     },
+     "type": "Uptime"
+    },
+    {
+     "result": {
+      "cores": {
+       "logical": 8,
+       "physical": 4
+      },
+      "cpu": "Example CPU",
+      "temperature": 51
+     },
+     "type": "CPU"
+    },
+    {
+     "result": [
+      "high",
+      null,
+      42
+     ],
+     "type": "CPUUsage"
+    },
+    {
+     "result": [
+      1.5
+     ],
+     "type": "Loadavg"
+    },
+    {
+     "result": {
+      "not": "a list"
+     },
+     "type": "GPU"
+    },
+    {
+     "result": {
+      "total": 8589934592,
+      "used": 1488727416
+     },
+     "type": "Memory"
+    },
+    {
+     "result": [
+      {
+       "total": 2147483648,
+       "used": 1009044937
+      }
+     ],
+     "type": "Swap"
+    },
+    {
+     "result": "disk?",
+     "type": "Disk"
+    },
+    {
+     "result": [
+      {
+       "capacity": 37,
+       "modelName": "Example Cell",
+       "status": "AC Connected, Charging"
+      }
+     ],
+     "type": "Battery"
+    }
+   ]
+  },
+  "source": "fastfetch",
+  "state": "malformé"
+ },
+ {
+  "id": "fastfetch-3-1",
+  "input": {
+   "nvidia": "0, x, 1, 2\n0, 1, 2\n",
+   "payload": [
+    {
+     "result": {
+      "hostName": "delta.example.lan"
+     },
+     "type": "Title"
+    },
+    {
+     "result": {
+      "prettyName": "Example Linux 1.0"
+     },
+     "type": "OS"
+    },
+    {
+     "result": {
+      "name": "Box 5",
+      "vendor": "Example",
+      "version": "1"
+     },
+     "type": "Host"
+    },
+    {
+     "result": {
+      "architecture": "x86_64",
+      "release": "6.1.0-example"
+     },
+     "type": "Kernel"
+    },
+    {
+     "result": {
+      "uptime": 69820625
+     },
+     "type": "Uptime"
+    },
+    {
+     "result": {
+      "cores": {
+       "logical": 8,
+       "physical": 4
+      },
+      "cpu": "Example CPU",
+      "temperature": 32
+     },
+     "type": "CPU"
+    },
+    {
+     "result": [
+      "high",
+      null,
+      42
+     ],
+     "type": "CPUUsage"
+    },
+    {
+     "result": [
+      1.5
+     ],
+     "type": "Loadavg"
+    },
+    {
+     "result": {
+      "not": "a list"
+     },
+     "type": "GPU"
+    },
+    {
+     "result": {
+      "total": 17179869184,
+      "used": 11953748177
+     },
+     "type": "Memory"
+    },
+    {
+     "result": [
+      {
+       "total": 2147483648,
+       "used": 593087722
+      }
+     ],
+     "type": "Swap"
+    },
+    {
+     "result": "disk?",
+     "type": "Disk"
+    },
+    {
+     "result": [
+      {
+       "capacity": 64,
+       "modelName": "Example Cell",
+       "status": "AC Connected, Charging"
+      }
+     ],
+     "type": "Battery"
+    }
+   ]
+  },
+  "source": "fastfetch",
+  "state": "malformé"
+ },
+ {
+  "id": "fastfetch-3-2",
+  "input": {
+   "nvidia": "0, x, 1, 2\n0, 1, 2\n",
+   "payload": [
+    {
+     "result": {
+      "hostName": "delta.example.lan"
+     },
+     "type": "Title"
+    },
+    {
+     "result": {
+      "prettyName": "Example Linux 1.0"
+     },
+     "type": "OS"
+    },
+    {
+     "result": {
+      "name": "Box 9",
+      "vendor": "Example",
+      "version": "1"
+     },
+     "type": "Host"
+    },
+    {
+     "result": {
+      "architecture": "x86_64",
+      "release": "6.1.0-example"
+     },
+     "type": "Kernel"
+    },
+    {
+     "result": {
+      "uptime": 879436056
+     },
+     "type": "Uptime"
+    },
+    {
+     "result": {
+      "cores": {
+       "logical": 8,
+       "physical": 4
+      },
+      "cpu": "Example CPU",
+      "temperature": 52
+     },
+     "type": "CPU"
+    },
+    {
+     "result": [
+      "high",
+      null,
+      42
+     ],
+     "type": "CPUUsage"
+    },
+    {
+     "result": [
+      1.5
+     ],
+     "type": "Loadavg"
+    },
+    {
+     "result": {
+      "not": "a list"
+     },
+     "type": "GPU"
+    },
+    {
+     "result": {
+      "total": 68719476736,
+      "used": 53918737855
+     },
+     "type": "Memory"
+    },
+    {
+     "result": [
+      {
+       "total": 2147483648,
+       "used": 868409913
+      }
+     ],
+     "type": "Swap"
+    },
+    {
+     "result": "disk?",
+     "type": "Disk"
+    },
+    {
+     "result": [
+      {
+       "capacity": 12,
+       "modelName": "Example Cell",
+       "status": "AC Connected, Charging"
+      }
+     ],
+     "type": "Battery"
+    }
+   ]
+  },
+  "source": "fastfetch",
+  "state": "malformé"
+ },
+ {
+  "id": "docker-0-0",
+  "input": {
+   "inspect": {
+    "HostConfig": {
+     "Memory": 536870912,
+     "NanoCpus": 1500000000,
+     "RestartPolicy": {
+      "Name": "unless-stopped"
+     }
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "backend": {},
+      "default": {}
+     }
+    },
+    "RestartCount": 0,
+    "State": {
+     "ExitCode": 0,
+     "Health": {
+      "Status": "healthy"
+     },
+     "OOMKilled": false,
+     "Running": true,
+     "StartedAt": "2026-12-01T08:00:00.123456789Z",
+     "Status": "running"
+    }
+   },
+   "logs": "2026-12-01T08:00:00Z started on 192.0.2.41\n",
+   "summary": {
+    "Id": "f0bb81676644ab24918b1ec33281b7e1958ec9ab02196ab9125527cf48452602",
+    "Image": "example/svc-charlie-74:1.2",
+    "Mounts": [
+     {
+      "Destination": "/data",
+      "RW": true,
+      "Type": "volume"
+     },
+     {
+      "Destination": "/config",
+      "RW": false,
+      "Type": "bind"
+     }
+    ],
+    "Names": [
+     "/svc-charlie-74"
+    ],
+    "Ports": [
+     {
+      "PrivatePort": 8080,
+      "PublicPort": 3180,
+      "Type": "tcp"
+     },
+     {
+      "PrivatePort": 9090
+     }
+    ],
+    "State": "running",
+    "Status": "Up 3 hours"
+   }
+  },
+  "source": "docker",
+  "state": "ok"
+ },
+ {
+  "id": "docker-0-1",
+  "input": {
+   "inspect": {
+    "HostConfig": {
+     "Memory": 536870912,
+     "NanoCpus": 1500000000,
+     "RestartPolicy": {
+      "Name": "unless-stopped"
+     }
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "backend": {},
+      "default": {}
+     }
+    },
+    "RestartCount": 0,
+    "State": {
+     "ExitCode": 0,
+     "Health": {
+      "Status": "healthy"
+     },
+     "OOMKilled": false,
+     "Running": true,
+     "StartedAt": "2026-12-01T08:00:00.123456789Z",
+     "Status": "running"
+    }
+   },
+   "logs": "2026-12-01T08:00:00Z started on 192.0.2.235\n",
+   "summary": {
+    "Id": "eca191de5d1d4d044ac429b62bdd9eb27a1a7c65dffe3084a138c9cb4f3339ed",
+    "Image": "example/svc-echo-62:1.7",
+    "Mounts": [
+     {
+      "Destination": "/data",
+      "RW": true,
+      "Type": "volume"
+     },
+     {
+      "Destination": "/config",
+      "RW": false,
+      "Type": "bind"
+     }
+    ],
+    "Names": [
+     "/svc-echo-62"
+    ],
+    "Ports": [
+     {
+      "PrivatePort": 8080,
+      "PublicPort": 3389,
+      "Type": "tcp"
+     },
+     {
+      "PrivatePort": 9090
+     }
+    ],
+    "State": "running",
+    "Status": "Up 3 hours"
+   }
+  },
+  "source": "docker",
+  "state": "ok"
+ },
+ {
+  "id": "docker-0-2",
+  "input": {
+   "inspect": {
+    "HostConfig": {
+     "Memory": 536870912,
+     "NanoCpus": 1500000000,
+     "RestartPolicy": {
+      "Name": "unless-stopped"
+     }
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "backend": {},
+      "default": {}
+     }
+    },
+    "RestartCount": 0,
+    "State": {
+     "ExitCode": 0,
+     "Health": {
+      "Status": "healthy"
+     },
+     "OOMKilled": false,
+     "Running": true,
+     "StartedAt": "2026-12-01T08:00:00.123456789Z",
+     "Status": "running"
+    }
+   },
+   "logs": "2026-12-01T08:00:00Z started on 192.0.2.242\n",
+   "summary": {
+    "Id": "3aae33358359bfdc3c310135914c78ff2144965d2dbe70f80eb3431b0dca349d",
+    "Image": "example/svc-echo-61:1.4",
+    "Mounts": [
+     {
+      "Destination": "/data",
+      "RW": true,
+      "Type": "volume"
+     },
+     {
+      "Destination": "/config",
+      "RW": false,
+      "Type": "bind"
+     }
+    ],
+    "Names": [
+     "/svc-echo-61"
+    ],
+    "Ports": [
+     {
+      "PrivatePort": 8080,
+      "PublicPort": 3579,
+      "Type": "tcp"
+     },
+     {
+      "PrivatePort": 9090
+     }
+    ],
+    "State": "running",
+    "Status": "Up 3 hours"
+   }
+  },
+  "source": "docker",
+  "state": "ok"
+ },
+ {
+  "id": "docker-1-0",
+  "input": {
+   "inspect": {
+    "HostConfig": {
+     "Memory": 536870912,
+     "NanoCpus": 1500000000,
+     "RestartPolicy": {
+      "Name": "unless-stopped"
+     }
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "backend": {},
+      "default": {}
+     }
+    },
+    "RestartCount": 3,
+    "State": {
+     "ExitCode": 0,
+     "Health": {
+      "Status": "unhealthy"
+     },
+     "OOMKilled": false,
+     "Running": true,
+     "StartedAt": "2026-12-01T08:00:00.123456789Z",
+     "Status": "running"
+    }
+   },
+   "logs": "\u001b[31merror\u001b[0m: probe failed\n",
+   "summary": {
+    "Id": "520eb48071f361bdeea8845df6e787b369245b43608bdd0b894880909e93a5ae",
+    "Image": "example/svc-echo-79:1.4",
+    "Mounts": [
+     {
+      "Destination": "/data",
+      "RW": true,
+      "Type": "volume"
+     },
+     {
+      "Destination": "/config",
+      "RW": false,
+      "Type": "bind"
+     }
+    ],
+    "Names": [
+     "/svc-echo-79"
+    ],
+    "Ports": [
+     {
+      "PrivatePort": 8080,
+      "PublicPort": 3635,
+      "Type": "tcp"
+     },
+     {
+      "PrivatePort": 9090
+     }
+    ],
+    "State": "running",
+    "Status": "Up 2 minutes (unhealthy)"
+   }
+  },
+  "source": "docker",
+  "state": "dégradé"
+ },
+ {
+  "id": "docker-1-1",
+  "input": {
+   "inspect": {
+    "HostConfig": {
+     "Memory": 536870912,
+     "NanoCpus": 1500000000,
+     "RestartPolicy": {
+      "Name": "unless-stopped"
+     }
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "backend": {},
+      "default": {}
+     }
+    },
+    "RestartCount": 7,
+    "State": {
+     "ExitCode": 0,
+     "Health": {
+      "Status": "unhealthy"
+     },
+     "OOMKilled": false,
+     "Running": true,
+     "StartedAt": "2026-12-01T08:00:00.123456789Z",
+     "Status": "running"
+    }
+   },
+   "logs": "\u001b[31merror\u001b[0m: probe failed\n",
+   "summary": {
+    "Id": "1acc583def65b6ac7e055b7cfc587a5601148754f360b072d19c31f19ce821e2",
+    "Image": "example/svc-delta-67:1.2",
+    "Mounts": [
+     {
+      "Destination": "/data",
+      "RW": true,
+      "Type": "volume"
+     },
+     {
+      "Destination": "/config",
+      "RW": false,
+      "Type": "bind"
+     }
+    ],
+    "Names": [
+     "/svc-delta-67"
+    ],
+    "Ports": [
+     {
+      "PrivatePort": 8080,
+      "PublicPort": 3472,
+      "Type": "tcp"
+     },
+     {
+      "PrivatePort": 9090
+     }
+    ],
+    "State": "running",
+    "Status": "Up 2 minutes (unhealthy)"
+   }
+  },
+  "source": "docker",
+  "state": "dégradé"
+ },
+ {
+  "id": "docker-1-2",
+  "input": {
+   "inspect": {
+    "HostConfig": {
+     "Memory": 536870912,
+     "NanoCpus": 1500000000,
+     "RestartPolicy": {
+      "Name": "unless-stopped"
+     }
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "backend": {},
+      "default": {}
+     }
+    },
+    "RestartCount": 9,
+    "State": {
+     "ExitCode": 0,
+     "Health": {
+      "Status": "unhealthy"
+     },
+     "OOMKilled": false,
+     "Running": true,
+     "StartedAt": "2026-12-01T08:00:00.123456789Z",
+     "Status": "running"
+    }
+   },
+   "logs": "\u001b[31merror\u001b[0m: probe failed\n",
+   "summary": {
+    "Id": "5cc1b8b0b33ea8e2e173b2305abb901f453aaa8c74a0448904e10c6f69b2db49",
+    "Image": "example/svc-bravo-43:1.5",
+    "Mounts": [
+     {
+      "Destination": "/data",
+      "RW": true,
+      "Type": "volume"
+     },
+     {
+      "Destination": "/config",
+      "RW": false,
+      "Type": "bind"
+     }
+    ],
+    "Names": [
+     "/svc-bravo-43"
+    ],
+    "Ports": [
+     {
+      "PrivatePort": 8080,
+      "PublicPort": 3353,
+      "Type": "tcp"
+     },
+     {
+      "PrivatePort": 9090
+     }
+    ],
+    "State": "running",
+    "Status": "Up 2 minutes (unhealthy)"
+   }
+  },
+  "source": "docker",
+  "state": "dégradé"
+ },
+ {
+  "id": "docker-2-0",
+  "input": {
+   "inspect": {
+    "HostConfig": {
+     "Memory": 536870912,
+     "NanoCpus": 1500000000,
+     "RestartPolicy": {
+      "Name": "unless-stopped"
+     }
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "backend": {},
+      "default": {}
+     }
+    },
+    "RestartCount": 0,
+    "State": {
+     "ExitCode": 137,
+     "Health": {
+      "Status": "healthy"
+     },
+     "OOMKilled": true,
+     "Running": false,
+     "StartedAt": "2026-12-01T08:00:00.123456789Z",
+     "Status": "exited"
+    }
+   },
+   "logs": "",
+   "summary": {
+    "Id": "c586c6b8c8ac6ddc5236b907ef55ae2d5a6f47b7a19a10df2da835c808578d62",
+    "Image": "example/svc-delta-44:1.6",
+    "Mounts": [
+     {
+      "Destination": "/data",
+      "RW": true,
+      "Type": "volume"
+     },
+     {
+      "Destination": "/config",
+      "RW": false,
+      "Type": "bind"
+     }
+    ],
+    "Names": [
+     "/svc-delta-44"
+    ],
+    "Ports": [
+     {
+      "PrivatePort": 8080,
+      "PublicPort": 3483,
+      "Type": "tcp"
+     },
+     {
+      "PrivatePort": 9090
+     }
+    ],
+    "State": "exited",
+    "Status": "Exited (137) 1 hour ago"
+   }
+  },
+  "source": "docker",
+  "state": "hors ligne"
+ },
+ {
+  "id": "docker-2-1",
+  "input": {
+   "inspect": {
+    "HostConfig": {
+     "Memory": 536870912,
+     "NanoCpus": 1500000000,
+     "RestartPolicy": {
+      "Name": "unless-stopped"
+     }
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "backend": {},
+      "default": {}
+     }
+    },
+    "RestartCount": 0,
+    "State": {
+     "ExitCode": 137,
+     "Health": {
+      "Status": "healthy"
+     },
+     "OOMKilled": true,
+     "Running": false,
+     "StartedAt": "2026-12-01T08:00:00.123456789Z",
+     "Status": "exited"
+    }
+   },
+   "logs": "",
+   "summary": {
+    "Id": "d9c93d3ae22b5cacf419bfca2afa6c49bb4327b1cd331a42f6338a3c9fc1875e",
+    "Image": "example/svc-bravo-93:1.5",
+    "Mounts": [
+     {
+      "Destination": "/data",
+      "RW": true,
+      "Type": "volume"
+     },
+     {
+      "Destination": "/config",
+      "RW": false,
+      "Type": "bind"
+     }
+    ],
+    "Names": [
+     "/svc-bravo-93"
+    ],
+    "Ports": [
+     {
+      "PrivatePort": 8080,
+      "PublicPort": 3579,
+      "Type": "tcp"
+     },
+     {
+      "PrivatePort": 9090
+     }
+    ],
+    "State": "exited",
+    "Status": "Exited (137) 1 hour ago"
+   }
+  },
+  "source": "docker",
+  "state": "hors ligne"
+ },
+ {
+  "id": "docker-2-2",
+  "input": {
+   "inspect": {
+    "HostConfig": {
+     "Memory": 536870912,
+     "NanoCpus": 1500000000,
+     "RestartPolicy": {
+      "Name": "unless-stopped"
+     }
+    },
+    "NetworkSettings": {
+     "Networks": {
+      "backend": {},
+      "default": {}
+     }
+    },
+    "RestartCount": 0,
+    "State": {
+     "ExitCode": 137,
+     "Health": {
+      "Status": "healthy"
+     },
+     "OOMKilled": true,
+     "Running": false,
+     "StartedAt": "2026-12-01T08:00:00.123456789Z",
+     "Status": "exited"
+    }
+   },
+   "logs": "",
+   "summary": {
+    "Id": "d79998e37046b505e73caccf31e794c5bfd566625468a58644974def546f1f9c",
+    "Image": "example/svc-delta-67:1.0",
+    "Mounts": [
+     {
+      "Destination": "/data",
+      "RW": true,
+      "Type": "volume"
+     },
+     {
+      "Destination": "/config",
+      "RW": false,
+      "Type": "bind"
+     }
+    ],
+    "Names": [
+     "/svc-delta-67"
+    ],
+    "Ports": [
+     {
+      "PrivatePort": 8080,
+      "PublicPort": 3524,
+      "Type": "tcp"
+     },
+     {
+      "PrivatePort": 9090
+     }
+    ],
+    "State": "exited",
+    "Status": "Exited (137) 1 hour ago"
+   }
+  },
+  "source": "docker",
+  "state": "hors ligne"
+ },
+ {
+  "id": "docker-3-0",
+  "input": {
+   "inspect": {
+    "HostConfig": [],
+    "RestartCount": 2,
+    "State": "broken"
+   },
+   "logs": "\u0001\u0000\u0000\u0000\u0000\u0000\u0000short",
+   "summary": {
+    "Id": "03b5b560f9d55e490501831d2cd7f8c8fce28645567fafe126f62ff6175e26e8",
+    "Image": "example/svc-echo-72:1.3",
+    "Mounts": null,
+    "Names": "not-a-list",
+    "Ports": [
+     {
+      "PrivatePort": "8080"
+     },
+     "junk"
+    ],
+    "State": "running",
+    "Status": "Up 3 hours"
+   }
+  },
+  "source": "docker",
+  "state": "malformé"
+ },
+ {
+  "id": "docker-3-1",
+  "input": {
+   "inspect": {
+    "HostConfig": [],
+    "RestartCount": 2,
+    "State": "broken"
+   },
+   "logs": "\u0001\u0000\u0000\u0000\u0000\u0000\u0000short",
+   "summary": {
+    "Id": "4a78b79074f63861c3030f647111386155d5ebb64f8e9206cd594e497710b88f",
+    "Image": "example/svc-delta-30:1.8",
+    "Mounts": null,
+    "Names": "not-a-list",
+    "Ports": [
+     {
+      "PrivatePort": "8080"
+     },
+     "junk"
+    ],
+    "State": "running",
+    "Status": "Up 3 hours"
+   }
+  },
+  "source": "docker",
+  "state": "malformé"
+ },
+ {
+  "id": "docker-3-2",
+  "input": {
+   "inspect": {
+    "HostConfig": [],
+    "RestartCount": 2,
+    "State": "broken"
+   },
+   "logs": "\u0001\u0000\u0000\u0000\u0000\u0000\u0000short",
+   "summary": {
+    "Id": "06aa0903d45b6cf741b6d5fa4765ccedc651cecf8bd1c50bf3fbd0f1194aeb7e",
+    "Image": "example/svc-bravo-85:1.4",
+    "Mounts": null,
+    "Names": "not-a-list",
+    "Ports": [
+     {
+      "PrivatePort": "8080"
+     },
+     "junk"
+    ],
+    "State": "running",
+    "Status": "Up 3 hours"
+   }
+  },
+  "source": "docker",
+  "state": "malformé"
+ },
+ {
+  "id": "mcp-0-0",
+  "input": {
+   "config": {
+    "expect": {
+     "service": "example"
+    },
+    "facts": [
+     {
+      "key": "documents",
+      "label": "Documents"
+     }
+    ],
+    "health_keys": [
+     {
+      "critical": true,
+      "key": "index",
+      "label": "Index"
+     },
+     {
+      "critical": false,
+      "key": "cache",
+      "label": "Cache"
+     }
+    ],
+    "health_url": "http://echo.example.lan:8336/health",
+    "host": "echo",
+    "id": "mcp-echo",
+    "name": "MCP Echo",
+    "purpose": "Serveur MCP fictif.",
+    "state": "deployed",
+    "tools": [
+     {
+      "description": "Recherche",
+      "name": "search",
+      "params": [
+       {
+        "name": "q",
+        "required": true,
+        "type": "string"
+       }
+      ]
+     }
+    ],
+    "transport": "http",
+    "url": "http://echo.example.lan:8336/mcp"
+   },
+   "response": {
+    "body": {
+     "cache": true,
+     "documents": 3692,
+     "index": true,
+     "service": "example"
+    },
+    "status": 200
+   }
+  },
+  "source": "mcp",
+  "state": "ok"
+ },
+ {
+  "id": "mcp-0-1",
+  "input": {
+   "config": {
+    "expect": {
+     "service": "example"
+    },
+    "facts": [
+     {
+      "key": "documents",
+      "label": "Documents"
+     }
+    ],
+    "health_keys": [
+     {
+      "critical": true,
+      "key": "index",
+      "label": "Index"
+     },
+     {
+      "critical": false,
+      "key": "cache",
+      "label": "Cache"
+     }
+    ],
+    "health_url": "http://bravo.example.lan:8990/health",
+    "host": "bravo",
+    "id": "mcp-bravo",
+    "name": "MCP Bravo",
+    "purpose": "Serveur MCP fictif.",
+    "state": "deployed",
+    "tools": [
+     {
+      "description": "Recherche",
+      "name": "search",
+      "params": [
+       {
+        "name": "q",
+        "required": true,
+        "type": "string"
+       }
+      ]
+     }
+    ],
+    "transport": "http",
+    "url": "http://bravo.example.lan:8990/mcp"
+   },
+   "response": {
+    "body": {
+     "cache": true,
+     "documents": 547,
+     "index": true,
+     "service": "example"
+    },
+    "status": 200
+   }
+  },
+  "source": "mcp",
+  "state": "ok"
+ },
+ {
+  "id": "mcp-0-2",
+  "input": {
+   "config": {
+    "expect": {
+     "service": "example"
+    },
+    "facts": [
+     {
+      "key": "documents",
+      "label": "Documents"
+     }
+    ],
+    "health_keys": [
+     {
+      "critical": true,
+      "key": "index",
+      "label": "Index"
+     },
+     {
+      "critical": false,
+      "key": "cache",
+      "label": "Cache"
+     }
+    ],
+    "health_url": "http://echo.example.lan:8044/health",
+    "host": "echo",
+    "id": "mcp-echo",
+    "name": "MCP Echo",
+    "purpose": "Serveur MCP fictif.",
+    "state": "deployed",
+    "tools": [
+     {
+      "description": "Recherche",
+      "name": "search",
+      "params": [
+       {
+        "name": "q",
+        "required": true,
+        "type": "string"
+       }
+      ]
+     }
+    ],
+    "transport": "http",
+    "url": "http://echo.example.lan:8044/mcp"
+   },
+   "response": {
+    "body": {
+     "cache": true,
+     "documents": 2898,
+     "index": true,
+     "service": "example"
+    },
+    "status": 200
+   }
+  },
+  "source": "mcp",
+  "state": "ok"
+ },
+ {
+  "id": "mcp-1-0",
+  "input": {
+   "config": {
+    "expect": {
+     "service": "example"
+    },
+    "facts": [
+     {
+      "key": "documents",
+      "label": "Documents"
+     }
+    ],
+    "health_keys": [
+     {
+      "critical": true,
+      "key": "index",
+      "label": "Index"
+     },
+     {
+      "critical": false,
+      "key": "cache",
+      "label": "Cache"
+     }
+    ],
+    "health_url": "http://bravo.example.lan:8973/health",
+    "host": "bravo",
+    "id": "mcp-bravo",
+    "name": "MCP Bravo",
+    "purpose": "Serveur MCP fictif.",
+    "state": "deployed",
+    "tools": [
+     {
+      "description": "Recherche",
+      "name": "search",
+      "params": [
+       {
+        "name": "q",
+        "required": true,
+        "type": "string"
+       }
+      ]
+     }
+    ],
+    "transport": "http",
+    "url": "http://bravo.example.lan:8973/mcp"
+   },
+   "response": {
+    "body": {
+     "cache": false,
+     "documents": 0,
+     "index": true,
+     "service": "example"
+    },
+    "status": 503
+   }
+  },
+  "source": "mcp",
+  "state": "dégradé"
+ },
+ {
+  "id": "mcp-1-1",
+  "input": {
+   "config": {
+    "expect": {
+     "service": "example"
+    },
+    "facts": [
+     {
+      "key": "documents",
+      "label": "Documents"
+     }
+    ],
+    "health_keys": [
+     {
+      "critical": true,
+      "key": "index",
+      "label": "Index"
+     },
+     {
+      "critical": false,
+      "key": "cache",
+      "label": "Cache"
+     }
+    ],
+    "health_url": "http://echo.example.lan:8355/health",
+    "host": "echo",
+    "id": "mcp-echo",
+    "name": "MCP Echo",
+    "purpose": "Serveur MCP fictif.",
+    "state": "deployed",
+    "tools": [
+     {
+      "description": "Recherche",
+      "name": "search",
+      "params": [
+       {
+        "name": "q",
+        "required": true,
+        "type": "string"
+       }
+      ]
+     }
+    ],
+    "transport": "http",
+    "url": "http://echo.example.lan:8355/mcp"
+   },
+   "response": {
+    "body": {
+     "cache": false,
+     "documents": 0,
+     "index": true,
+     "service": "example"
+    },
+    "status": 503
+   }
+  },
+  "source": "mcp",
+  "state": "dégradé"
+ },
+ {
+  "id": "mcp-1-2",
+  "input": {
+   "config": {
+    "expect": {
+     "service": "example"
+    },
+    "facts": [
+     {
+      "key": "documents",
+      "label": "Documents"
+     }
+    ],
+    "health_keys": [
+     {
+      "critical": true,
+      "key": "index",
+      "label": "Index"
+     },
+     {
+      "critical": false,
+      "key": "cache",
+      "label": "Cache"
+     }
+    ],
+    "health_url": "http://echo.example.lan:8245/health",
+    "host": "echo",
+    "id": "mcp-echo",
+    "name": "MCP Echo",
+    "purpose": "Serveur MCP fictif.",
+    "state": "deployed",
+    "tools": [
+     {
+      "description": "Recherche",
+      "name": "search",
+      "params": [
+       {
+        "name": "q",
+        "required": true,
+        "type": "string"
+       }
+      ]
+     }
+    ],
+    "transport": "http",
+    "url": "http://echo.example.lan:8245/mcp"
+   },
+   "response": {
+    "body": {
+     "cache": false,
+     "documents": 0,
+     "index": true,
+     "service": "example"
+    },
+    "status": 503
+   }
+  },
+  "source": "mcp",
+  "state": "dégradé"
+ },
+ {
+  "id": "mcp-2-0",
+  "input": {
+   "config": {
+    "expect": {
+     "service": "example"
+    },
+    "facts": [
+     {
+      "key": "documents",
+      "label": "Documents"
+     }
+    ],
+    "health_keys": [
+     {
+      "critical": true,
+      "key": "index",
+      "label": "Index"
+     },
+     {
+      "critical": false,
+      "key": "cache",
+      "label": "Cache"
+     }
+    ],
+    "health_url": "http://alpha.example.lan:8821/health",
+    "host": "alpha",
+    "id": "mcp-alpha",
+    "name": "MCP Alpha",
+    "purpose": "Serveur MCP fictif.",
+    "state": "declared",
+    "tools": [
+     {
+      "description": "Recherche",
+      "name": "search",
+      "params": [
+       {
+        "name": "q",
+        "required": true,
+        "type": "string"
+       }
+      ]
+     }
+    ],
+    "transport": "http",
+    "url": "http://alpha.example.lan:8821/mcp"
+   },
+   "response": {
+    "error": "connection refused"
+   }
+  },
+  "source": "mcp",
+  "state": "hors ligne"
+ },
+ {
+  "id": "mcp-2-1",
+  "input": {
+   "config": {
+    "expect": {
+     "service": "example"
+    },
+    "facts": [
+     {
+      "key": "documents",
+      "label": "Documents"
+     }
+    ],
+    "health_keys": [
+     {
+      "critical": true,
+      "key": "index",
+      "label": "Index"
+     },
+     {
+      "critical": false,
+      "key": "cache",
+      "label": "Cache"
+     }
+    ],
+    "health_url": "http://echo.example.lan:8402/health",
+    "host": "echo",
+    "id": "mcp-echo",
+    "name": "MCP Echo",
+    "purpose": "Serveur MCP fictif.",
+    "state": "deployed",
+    "tools": [
+     {
+      "description": "Recherche",
+      "name": "search",
+      "params": [
+       {
+        "name": "q",
+        "required": true,
+        "type": "string"
+       }
+      ]
+     }
+    ],
+    "transport": "http",
+    "url": "http://echo.example.lan:8402/mcp"
+   },
+   "response": {
+    "error": "connection refused"
+   }
+  },
+  "source": "mcp",
+  "state": "hors ligne"
+ },
+ {
+  "id": "mcp-2-2",
+  "input": {
+   "config": {
+    "expect": {
+     "service": "example"
+    },
+    "facts": [
+     {
+      "key": "documents",
+      "label": "Documents"
+     }
+    ],
+    "health_keys": [
+     {
+      "critical": true,
+      "key": "index",
+      "label": "Index"
+     },
+     {
+      "critical": false,
+      "key": "cache",
+      "label": "Cache"
+     }
+    ],
+    "health_url": "http://echo.example.lan:8646/health",
+    "host": "echo",
+    "id": "mcp-echo",
+    "name": "MCP Echo",
+    "purpose": "Serveur MCP fictif.",
+    "state": "declared",
+    "tools": [
+     {
+      "description": "Recherche",
+      "name": "search",
+      "params": [
+       {
+        "name": "q",
+        "required": true,
+        "type": "string"
+       }
+      ]
+     }
+    ],
+    "transport": "http",
+    "url": "http://echo.example.lan:8646/mcp"
+   },
+   "response": {
+    "error": "connection refused"
+   }
+  },
+  "source": "mcp",
+  "state": "hors ligne"
+ },
+ {
+  "id": "mcp-2-3",
+  "input": {
+   "config": {
+    "expect": {
+     "service": "example"
+    },
+    "facts": [
+     {
+      "key": "documents",
+      "label": "Documents"
+     }
+    ],
+    "health_keys": [
+     {
+      "critical": true,
+      "key": "index",
+      "label": "Index"
+     },
+     {
+      "critical": false,
+      "key": "cache",
+      "label": "Cache"
+     }
+    ],
+    "health_url": "http://echo.example.lan:8072/health",
+    "host": "echo",
+    "id": "mcp-echo",
+    "name": "MCP Echo",
+    "purpose": "Serveur MCP fictif.",
+    "state": "deployed",
+    "tools": [
+     {
+      "description": "Recherche",
+      "name": "search",
+      "params": [
+       {
+        "name": "q",
+        "required": true,
+        "type": "string"
+       }
+      ]
+     }
+    ],
+    "transport": "http",
+    "url": "http://echo.example.lan:8072/mcp"
+   },
+   "response": {
+    "error": "connection refused"
+   }
+  },
+  "source": "mcp",
+  "state": "hors ligne"
+ },
+ {
+  "id": "mcp-3-0",
+  "input": {
+   "config": {
+    "expect": {
+     "service": "example"
+    },
+    "facts": [
+     {
+      "key": "documents",
+      "label": "Documents"
+     }
+    ],
+    "health_keys": [
+     {
+      "label": "sans clé"
+     },
+     3
+    ],
+    "health_url": "http://alpha.example.lan:8632/health",
+    "host": "alpha",
+    "id": "mcp-alpha",
+    "name": "MCP Alpha",
+    "purpose": "Serveur MCP fictif.",
+    "state": "deployed",
+    "tools": "not-a-list",
+    "transport": "http",
+    "url": "http://alpha.example.lan:8632/mcp"
+   },
+   "response": {
+    "raw": "<html>not json</html>",
+    "status": 200
+   }
+  },
+  "source": "mcp",
+  "state": "malformé"
+ },
+ {
+  "id": "mcp-3-1",
+  "input": {
+   "config": {
+    "expect": {
+     "service": "example"
+    },
+    "facts": [
+     {
+      "key": "documents",
+      "label": "Documents"
+     }
+    ],
+    "health_keys": [
+     {
+      "label": "sans clé"
+     },
+     3
+    ],
+    "health_url": "http://delta.example.lan:8597/health",
+    "host": "delta",
+    "id": "mcp-delta",
+    "name": "MCP Delta",
+    "purpose": "Serveur MCP fictif.",
+    "state": "deployed",
+    "tools": "not-a-list",
+    "transport": "http",
+    "url": "http://delta.example.lan:8597/mcp"
+   },
+   "response": {
+    "raw": "<html>not json</html>",
+    "status": 200
+   }
+  },
+  "source": "mcp",
+  "state": "malformé"
+ },
+ {
+  "id": "mcp-3-2",
+  "input": {
+   "config": {
+    "expect": {
+     "service": "example"
+    },
+    "facts": [
+     {
+      "key": "documents",
+      "label": "Documents"
+     }
+    ],
+    "health_keys": [
+     {
+      "label": "sans clé"
+     },
+     3
+    ],
+    "health_url": "http://bravo.example.lan:8892/health",
+    "host": "bravo",
+    "id": "mcp-bravo",
+    "name": "MCP Bravo",
+    "purpose": "Serveur MCP fictif.",
+    "state": "deployed",
+    "tools": "not-a-list",
+    "transport": "http",
+    "url": "http://bravo.example.lan:8892/mcp"
+   },
+   "response": {
+    "raw": "<html>not json</html>",
+    "status": 200
+   }
+  },
+  "source": "mcp",
+  "state": "malformé"
+ },
+ {
+  "id": "argos-0-0",
+  "input": {
+   "history": {
+    "runs": [
+     {
+      "error": null,
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 1,
+      "result": {
+       "items": 67
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "success",
+      "trigger": "timer"
+     }
+    ]
+   },
+   "progress": {
+    "error": null,
+    "finished_at": "2026-12-01T06:05:00Z",
+    "progress": null,
+    "result": {
+     "items": 12
+    },
+    "running": false,
+    "started_at": "2026-12-01T06:00:00Z"
+   }
+  },
+  "source": "argos",
+  "state": "ok"
+ },
+ {
+  "id": "argos-0-1",
+  "input": {
+   "history": {
+    "runs": [
+     {
+      "error": null,
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 1,
+      "result": {
+       "items": 16
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "success",
+      "trigger": "manual"
+     },
+     {
+      "error": null,
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 2,
+      "result": {
+       "items": 82
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "success",
+      "trigger": "manual"
+     },
+     {
+      "error": null,
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 3,
+      "result": {
+       "items": 50
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "success",
+      "trigger": "manual"
+     }
+    ]
+   },
+   "progress": {
+    "error": null,
+    "finished_at": "2026-12-01T06:05:00Z",
+    "progress": null,
+    "result": {
+     "items": 12
+    },
+    "running": false,
+    "started_at": "2026-12-01T06:00:00Z"
+   }
+  },
+  "source": "argos",
+  "state": "ok"
+ },
+ {
+  "id": "argos-0-2",
+  "input": {
+   "history": {
+    "runs": [
+     {
+      "error": null,
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 1,
+      "result": {
+       "items": 80
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "success",
+      "trigger": "timer"
+     },
+     {
+      "error": null,
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 2,
+      "result": {
+       "items": 55
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "success",
+      "trigger": "manual"
+     }
+    ]
+   },
+   "progress": {
+    "error": null,
+    "finished_at": "2026-12-01T06:05:00Z",
+    "progress": null,
+    "result": {
+     "items": 12
+    },
+    "running": false,
+    "started_at": "2026-12-01T06:00:00Z"
+   }
+  },
+  "source": "argos",
+  "state": "ok"
+ },
+ {
+  "id": "argos-1-0",
+  "input": {
+   "history": {
+    "runs": [
+     {
+      "error": null,
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 1,
+      "result": {
+       "items": 81
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "success",
+      "trigger": "timer"
+     },
+     {
+      "error": null,
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 2,
+      "result": {
+       "items": 29
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "success",
+      "trigger": "manual"
+     },
+     {
+      "error": null,
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 3,
+      "result": {
+       "items": 16
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "success",
+      "trigger": "timer"
+     },
+     {
+      "error": "timeout",
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 4,
+      "result": {
+       "items": 75
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "failed",
+      "trigger": "manual"
+     }
+    ]
+   },
+   "progress": {
+    "progress": {
+     "completed": 3,
+     "failed": 1,
+     "label": "Collecte",
+     "percent": 8.5,
+     "stage": "fetch",
+     "total": 9
+    },
+    "running": true,
+    "started_at": "2026-12-01T06:00:00Z"
+   }
+  },
+  "source": "argos",
+  "state": "dégradé"
+ },
+ {
+  "id": "argos-1-1",
+  "input": {
+   "history": {
+    "runs": [
+     {
+      "error": "timeout",
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 1,
+      "result": {
+       "items": 97
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "failed",
+      "trigger": "timer"
+     }
+    ]
+   },
+   "progress": {
+    "progress": {
+     "completed": 3,
+     "failed": 1,
+     "label": "Collecte",
+     "percent": 21.0,
+     "stage": "fetch",
+     "total": 9
+    },
+    "running": true,
+    "started_at": "2026-12-01T06:00:00Z"
+   }
+  },
+  "source": "argos",
+  "state": "dégradé"
+ },
+ {
+  "id": "argos-1-2",
+  "input": {
+   "history": {
+    "runs": [
+     {
+      "error": null,
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 1,
+      "result": {
+       "items": 99
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "success",
+      "trigger": "manual"
+     },
+     {
+      "error": null,
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 2,
+      "result": {
+       "items": 57
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "success",
+      "trigger": "timer"
+     },
+     {
+      "error": null,
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 3,
+      "result": {
+       "items": 19
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "success",
+      "trigger": "timer"
+     },
+     {
+      "error": "timeout",
+      "finished_at": "2026-12-01T06:05:00Z",
+      "id": 4,
+      "result": {
+       "items": 21
+      },
+      "started_at": "2026-12-01T06:00:00Z",
+      "status": "failed",
+      "trigger": "manual"
+     }
+    ]
+   },
+   "progress": {
+    "progress": {
+     "completed": 3,
+     "failed": 1,
+     "label": "Collecte",
+     "percent": 10.5,
+     "stage": "fetch",
+     "total": 9
+    },
+    "running": true,
+    "started_at": "2026-12-01T06:00:00Z"
+   }
+  },
+  "source": "argos",
+  "state": "dégradé"
+ },
+ {
+  "id": "argos-2-0",
+  "input": {
+   "error": "connection refused"
+  },
+  "source": "argos",
+  "state": "hors ligne"
+ },
+ {
+  "id": "argos-2-1",
+  "input": {
+   "error": "connection refused"
+  },
+  "source": "argos",
+  "state": "hors ligne"
+ },
+ {
+  "id": "argos-2-2",
+  "input": {
+   "error": "connection refused"
+  },
+  "source": "argos",
+  "state": "hors ligne"
+ },
+ {
+  "id": "argos-3-0",
+  "input": {
+   "history": {
+    "runs": [
+     {
+      "id": "one",
+      "status": ""
+     }
+    ]
+   },
+   "progress": {
+    "running": "yes"
+   }
+  },
+  "source": "argos",
+  "state": "malformé"
+ },
+ {
+  "id": "argos-3-1",
+  "input": {
+   "history": {
+    "runs": [
+     {
+      "id": "one",
+      "status": ""
+     }
+    ]
+   },
+   "progress": {
+    "running": "yes"
+   }
+  },
+  "source": "argos",
+  "state": "malformé"
+ },
+ {
+  "id": "argos-3-2",
+  "input": {
+   "history": {
+    "runs": [
+     {
+      "id": "one",
+      "status": ""
+     }
+    ]
+   },
+   "progress": {
+    "running": "yes"
+   }
+  },
+  "source": "argos",
+  "state": "malformé"
+ },
+ {
+  "id": "config-0-0",
+  "input": {
+   "machines": [
+    {
+     "address": "192.0.2.132",
+     "id": "local",
+     "name": "Local",
+     "source": "local"
+    },
+    {
+     "address": "bravo.example.lan",
+     "id": "bravo",
+     "metrics_url": "http://bravo.example.lan:8766/metrics",
+     "name": "Bravo",
+     "source": "relay"
+    },
+    {
+     "address": "192.0.2.84",
+     "id": "nas",
+     "mount_path": "/srv/nas",
+     "name": "NAS",
+     "source": "mount"
+    }
+   ],
+   "mcps": [
+    {
+     "expect": {
+      "service": "example"
+     },
+     "facts": [
+      {
+       "key": "documents",
+       "label": "Documents"
+      }
+     ],
+     "health_keys": [
+      {
+       "critical": true,
+       "key": "index",
+       "label": "Index"
+      },
+      {
+       "critical": false,
+       "key": "cache",
+       "label": "Cache"
+      }
+     ],
+     "health_url": "http://bravo.example.lan:8186/health",
+     "host": "bravo",
+     "id": "mcp-bravo",
+     "name": "MCP Bravo",
+     "purpose": "Serveur MCP fictif.",
+     "state": "deployed",
+     "tools": [
+      {
+       "description": "Recherche",
+       "name": "search",
+       "params": [
+        {
+         "name": "q",
+         "required": true,
+         "type": "string"
+        }
+       ]
+      }
+     ],
+     "transport": "http",
+     "url": "http://bravo.example.lan:8186/mcp"
+    }
+   ],
+   "services": [
+    {
+     "category": "Outils",
+     "favicon_url": "/service-icons/example.svg",
+     "id": "app-bravo",
+     "name": "App Bravo",
+     "role": "Exemple",
+     "url": "http://bravo.example.lan:3735/"
+    },
+    {
+     "name": "Docs",
+     "url": "http://192.0.2.44:8080/"
+    }
+   ]
+  },
+  "source": "config",
+  "state": "ok"
+ },
+ {
+  "id": "config-0-1",
+  "input": {
+   "machines": [
+    {
+     "address": "192.0.2.193",
+     "id": "local",
+     "name": "Local",
+     "source": "local"
+    },
+    {
+     "address": "bravo.example.lan",
+     "id": "bravo",
+     "metrics_url": "http://bravo.example.lan:8766/metrics",
+     "name": "Bravo",
+     "source": "relay"
+    },
+    {
+     "address": "192.0.2.15",
+     "id": "nas",
+     "mount_path": "/srv/nas",
+     "name": "NAS",
+     "source": "mount"
+    }
+   ],
+   "mcps": [
+    {
+     "expect": {
+      "service": "example"
+     },
+     "facts": [
+      {
+       "key": "documents",
+       "label": "Documents"
+      }
+     ],
+     "health_keys": [
+      {
+       "critical": true,
+       "key": "index",
+       "label": "Index"
+      },
+      {
+       "critical": false,
+       "key": "cache",
+       "label": "Cache"
+      }
+     ],
+     "health_url": "http://charlie.example.lan:8257/health",
+     "host": "charlie",
+     "id": "mcp-charlie",
+     "name": "MCP Charlie",
+     "purpose": "Serveur MCP fictif.",
+     "state": "deployed",
+     "tools": [
+      {
+       "description": "Recherche",
+       "name": "search",
+       "params": [
+        {
+         "name": "q",
+         "required": true,
+         "type": "string"
+        }
+       ]
+      }
+     ],
+     "transport": "http",
+     "url": "http://charlie.example.lan:8257/mcp"
+    }
+   ],
+   "services": [
+    {
+     "category": "Outils",
+     "favicon_url": "/service-icons/example.svg",
+     "id": "app-bravo",
+     "name": "App Bravo",
+     "role": "Exemple",
+     "url": "http://bravo.example.lan:3111/"
+    },
+    {
+     "name": "Docs",
+     "url": "http://192.0.2.81:8080/"
+    }
+   ]
+  },
+  "source": "config",
+  "state": "ok"
+ },
+ {
+  "id": "config-0-2",
+  "input": {
+   "machines": [
+    {
+     "address": "192.0.2.185",
+     "id": "local",
+     "name": "Local",
+     "source": "local"
+    },
+    {
+     "address": "bravo.example.lan",
+     "id": "bravo",
+     "metrics_url": "http://bravo.example.lan:8766/metrics",
+     "name": "Bravo",
+     "source": "relay"
+    },
+    {
+     "address": "192.0.2.124",
+     "id": "nas",
+     "mount_path": "/srv/nas",
+     "name": "NAS",
+     "source": "mount"
+    }
+   ],
+   "mcps": [
+    {
+     "expect": {
+      "service": "example"
+     },
+     "facts": [
+      {
+       "key": "documents",
+       "label": "Documents"
+      }
+     ],
+     "health_keys": [
+      {
+       "critical": true,
+       "key": "index",
+       "label": "Index"
+      },
+      {
+       "critical": false,
+       "key": "cache",
+       "label": "Cache"
+      }
+     ],
+     "health_url": "http://delta.example.lan:8293/health",
+     "host": "delta",
+     "id": "mcp-delta",
+     "name": "MCP Delta",
+     "purpose": "Serveur MCP fictif.",
+     "state": "deployed",
+     "tools": [
+      {
+       "description": "Recherche",
+       "name": "search",
+       "params": [
+        {
+         "name": "q",
+         "required": true,
+         "type": "string"
+        }
+       ]
+      }
+     ],
+     "transport": "http",
+     "url": "http://delta.example.lan:8293/mcp"
+    }
+   ],
+   "services": [
+    {
+     "category": "Outils",
+     "favicon_url": "/service-icons/example.svg",
+     "id": "app-bravo",
+     "name": "App Bravo",
+     "role": "Exemple",
+     "url": "http://bravo.example.lan:3430/"
+    },
+    {
+     "name": "Docs",
+     "url": "http://192.0.2.45:8080/"
+    }
+   ]
+  },
+  "source": "config",
+  "state": "ok"
+ },
+ {
+  "id": "config-1-0",
+  "input": {
+   "machines": [
+    {
+     "address": "192.0.2.182",
+     "id": "local",
+     "name": "Local",
+     "source": "local"
+    },
+    {
+     "address": "echo.example.lan",
+     "id": "echo",
+     "metrics_url": "http://echo.example.lan:8766/metrics",
+     "name": "Echo",
+     "source": "relay"
+    },
+    {
+     "address": "192.0.2.197",
+     "id": "nas",
+     "mount_path": "/srv/nas",
+     "name": "NAS",
+     "source": "mount"
+    },
+    {
+     "address": "x.example.lan",
+     "id": "x",
+     "name": "X",
+     "source": "relay"
+    }
+   ],
+   "mcps": [
+    {
+     "expect": {
+      "service": "example"
+     },
+     "facts": [
+      {
+       "key": "documents",
+       "label": "Documents"
+      }
+     ],
+     "health_keys": [
+      {
+       "critical": true,
+       "key": "index",
+       "label": "Index"
+      },
+      {
+       "critical": false,
+       "key": "cache",
+       "label": "Cache"
+      }
+     ],
+     "health_url": "http://bravo.example.lan:8930/health",
+     "host": "bravo",
+     "id": "mcp-bravo",
+     "name": "MCP Bravo",
+     "purpose": "Serveur MCP fictif.",
+     "state": "deployed",
+     "tools": [
+      {
+       "description": "Recherche",
+       "name": "search",
+       "params": [
+        {
+         "name": "q",
+         "required": true,
+         "type": "string"
+        }
+       ]
+      }
+     ],
+     "transport": "http",
+     "url": "http://bravo.example.lan:8930/mcp"
+    },
+    {
+     "name": "Sans sonde",
+     "transport": "http"
+    }
+   ],
+   "services": [
+    {
+     "category": "Outils",
+     "favicon_url": "/service-icons/example.svg",
+     "id": "app-echo",
+     "name": "App Echo",
+     "role": "Exemple",
+     "url": "http://echo.example.lan:3899/"
+    },
+    {
+     "name": "Docs",
+     "url": "http://192.0.2.229:8080/"
+    },
+    {
+     "name": "Sans URL"
+    },
+    {
+     "category": "Outils",
+     "favicon_url": "/service-icons/example.svg",
+     "id": "app-echo",
+     "name": "App Echo",
+     "role": "Exemple",
+     "url": "http://echo.example.lan:3899/"
+    }
+   ]
+  },
+  "source": "config",
+  "state": "dégradé"
+ },
+ {
+  "id": "config-1-1",
+  "input": {
+   "machines": [
+    {
+     "address": "192.0.2.54",
+     "id": "local",
+     "name": "Local",
+     "source": "local"
+    },
+    {
+     "address": "echo.example.lan",
+     "id": "echo",
+     "metrics_url": "http://echo.example.lan:8766/metrics",
+     "name": "Echo",
+     "source": "relay"
+    },
+    {
+     "address": "192.0.2.30",
+     "id": "nas",
+     "mount_path": "/srv/nas",
+     "name": "NAS",
+     "source": "mount"
+    },
+    {
+     "address": "x.example.lan",
+     "id": "x",
+     "name": "X",
+     "source": "relay"
+    }
+   ],
+   "mcps": [
+    {
+     "expect": {
+      "service": "example"
+     },
+     "facts": [
+      {
+       "key": "documents",
+       "label": "Documents"
+      }
+     ],
+     "health_keys": [
+      {
+       "critical": true,
+       "key": "index",
+       "label": "Index"
+      },
+      {
+       "critical": false,
+       "key": "cache",
+       "label": "Cache"
+      }
+     ],
+     "health_url": "http://charlie.example.lan:8649/health",
+     "host": "charlie",
+     "id": "mcp-charlie",
+     "name": "MCP Charlie",
+     "purpose": "Serveur MCP fictif.",
+     "state": "deployed",
+     "tools": [
+      {
+       "description": "Recherche",
+       "name": "search",
+       "params": [
+        {
+         "name": "q",
+         "required": true,
+         "type": "string"
+        }
+       ]
+      }
+     ],
+     "transport": "http",
+     "url": "http://charlie.example.lan:8649/mcp"
+    },
+    {
+     "name": "Sans sonde",
+     "transport": "http"
+    }
+   ],
+   "services": [
+    {
+     "category": "Outils",
+     "favicon_url": "/service-icons/example.svg",
+     "id": "app-echo",
+     "name": "App Echo",
+     "role": "Exemple",
+     "url": "http://echo.example.lan:3462/"
+    },
+    {
+     "name": "Docs",
+     "url": "http://192.0.2.169:8080/"
+    },
+    {
+     "name": "Sans URL"
+    },
+    {
+     "category": "Outils",
+     "favicon_url": "/service-icons/example.svg",
+     "id": "app-echo",
+     "name": "App Echo",
+     "role": "Exemple",
+     "url": "http://echo.example.lan:3462/"
+    }
+   ]
+  },
+  "source": "config",
+  "state": "dégradé"
+ },
+ {
+  "id": "config-1-2",
+  "input": {
+   "machines": [
+    {
+     "address": "192.0.2.142",
+     "id": "local",
+     "name": "Local",
+     "source": "local"
+    },
+    {
+     "address": "bravo.example.lan",
+     "id": "bravo",
+     "metrics_url": "http://bravo.example.lan:8766/metrics",
+     "name": "Bravo",
+     "source": "relay"
+    },
+    {
+     "address": "192.0.2.237",
+     "id": "nas",
+     "mount_path": "/srv/nas",
+     "name": "NAS",
+     "source": "mount"
+    },
+    {
+     "address": "x.example.lan",
+     "id": "x",
+     "name": "X",
+     "source": "relay"
+    }
+   ],
+   "mcps": [
+    {
+     "expect": {
+      "service": "example"
+     },
+     "facts": [
+      {
+       "key": "documents",
+       "label": "Documents"
+      }
+     ],
+     "health_keys": [
+      {
+       "critical": true,
+       "key": "index",
+       "label": "Index"
+      },
+      {
+       "critical": false,
+       "key": "cache",
+       "label": "Cache"
+      }
+     ],
+     "health_url": "http://echo.example.lan:8593/health",
+     "host": "echo",
+     "id": "mcp-echo",
+     "name": "MCP Echo",
+     "purpose": "Serveur MCP fictif.",
+     "state": "deployed",
+     "tools": [
+      {
+       "description": "Recherche",
+       "name": "search",
+       "params": [
+        {
+         "name": "q",
+         "required": true,
+         "type": "string"
+        }
+       ]
+      }
+     ],
+     "transport": "http",
+     "url": "http://echo.example.lan:8593/mcp"
+    },
+    {
+     "name": "Sans sonde",
+     "transport": "http"
+    }
+   ],
+   "services": [
+    {
+     "category": "Outils",
+     "favicon_url": "/service-icons/example.svg",
+     "id": "app-bravo",
+     "name": "App Bravo",
+     "role": "Exemple",
+     "url": "http://bravo.example.lan:3107/"
+    },
+    {
+     "name": "Docs",
+     "url": "http://192.0.2.107:8080/"
+    },
+    {
+     "name": "Sans URL"
+    },
+    {
+     "category": "Outils",
+     "favicon_url": "/service-icons/example.svg",
+     "id": "app-bravo",
+     "name": "App Bravo",
+     "role": "Exemple",
+     "url": "http://bravo.example.lan:3107/"
+    }
+   ]
+  },
+  "source": "config",
+  "state": "dégradé"
+ },
+ {
+  "id": "config-3-0",
+  "input": {
+   "machines": [
+    {
+     "address": "m",
+     "id": "m",
+     "mount_path": "relative",
+     "name": "M",
+     "source": "mount"
+    },
+    7
+   ],
+   "mcps": [
+    {
+     "health_url": "http://example.lan/h",
+     "name": "Bad",
+     "transport": "carrier-pigeon"
+    },
+    "junk"
+   ],
+   "services": [
+    "junk",
+    {
+     "name": 3,
+     "url": "ftp://example.lan/"
+    },
+    null
+   ]
+  },
+  "source": "config",
+  "state": "malformé"
+ },
+ {
+  "id": "config-3-1",
+  "input": {
+   "machines": [
+    {
+     "address": "m",
+     "id": "m",
+     "mount_path": "relative",
+     "name": "M",
+     "source": "mount"
+    },
+    7
+   ],
+   "mcps": [
+    {
+     "health_url": "http://example.lan/h",
+     "name": "Bad",
+     "transport": "carrier-pigeon"
+    },
+    "junk"
+   ],
+   "services": [
+    "junk",
+    {
+     "name": 3,
+     "url": "ftp://example.lan/"
+    },
+    null
+   ]
+  },
+  "source": "config",
+  "state": "malformé"
+ },
+ {
+  "id": "config-3-2",
+  "input": {
+   "machines": [
+    {
+     "address": "m",
+     "id": "m",
+     "mount_path": "relative",
+     "name": "M",
+     "source": "mount"
+    },
+    7
+   ],
+   "mcps": [
+    {
+     "health_url": "http://example.lan/h",
+     "name": "Bad",
+     "transport": "carrier-pigeon"
+    },
+    "junk"
+   ],
+   "services": [
+    "junk",
+    {
+     "name": 3,
+     "url": "ftp://example.lan/"
+    },
+    null
+   ]
+  },
+  "source": "config",
+  "state": "malformé"
+ },
+ {
+  "id": "snapshot-0-0",
+  "input": {
+   "age": 14,
+   "budget": 10,
+   "data": {
+    "value": 4
+   },
+   "error": null,
+   "interval": 30
+  },
+  "source": "snapshot",
+  "state": "ok"
+ },
+ {
+  "id": "snapshot-0-1",
+  "input": {
+   "age": 11,
+   "budget": 10,
+   "data": {
+    "value": 34
+   },
+   "error": null,
+   "interval": 30
+  },
+  "source": "snapshot",
+  "state": "ok"
+ },
+ {
+  "id": "snapshot-0-2",
+  "input": {
+   "age": 1,
+   "budget": 10,
+   "data": {
+    "value": 98
+   },
+   "error": null,
+   "interval": 30
+  },
+  "source": "snapshot",
+  "state": "ok"
+ },
+ {
+  "id": "snapshot-1-0",
+  "input": {
+   "age": 92,
+   "budget": 10,
+   "data": {
+    "value": 25
+   },
+   "error": null,
+   "interval": 30
+  },
+  "source": "snapshot",
+  "state": "dégradé"
+ },
+ {
+  "id": "snapshot-1-1",
+  "input": {
+   "age": 5,
+   "budget": 10,
+   "data": {
+    "value": 81
+   },
+   "error": "collect failed",
+   "interval": 30
+  },
+  "source": "snapshot",
+  "state": "dégradé"
+ },
+ {
+  "id": "snapshot-1-2",
+  "input": {
+   "age": 495,
+   "budget": 10,
+   "data": {
+    "value": 24
+   },
+   "error": null,
+   "interval": 30
+  },
+  "source": "snapshot",
+  "state": "dégradé"
+ },
+ {
+  "id": "snapshot-1-3",
+  "input": {
+   "age": 5,
+   "budget": 10,
+   "data": {
+    "value": 5
+   },
+   "error": "collect failed",
+   "interval": 30
+  },
+  "source": "snapshot",
+  "state": "dégradé"
+ },
+ {
+  "id": "snapshot-2-0",
+  "input": {
+   "age": null,
+   "budget": 10,
+   "data": null,
+   "error": "never collected",
+   "interval": 30
+  },
+  "source": "snapshot",
+  "state": "hors ligne"
+ },
+ {
+  "id": "snapshot-2-1",
+  "input": {
+   "age": null,
+   "budget": 10,
+   "data": null,
+   "error": "never collected",
+   "interval": 30
+  },
+  "source": "snapshot",
+  "state": "hors ligne"
+ },
+ {
+  "id": "snapshot-2-2",
+  "input": {
+   "age": null,
+   "budget": 10,
+   "data": null,
+   "error": "never collected",
+   "interval": 30
+  },
+  "source": "snapshot",
+  "state": "hors ligne"
+ }
+]
