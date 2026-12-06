@@ -1,0 +1,23 @@
+# services.example.toml — catalogue d'exemple des services affichés sur l'accueil.
+# Lecteur : backend/server.py (load_services). Copier en services.local.toml et adapter.
+# Règles :
+# - id unique ; une entrée sans url http(s) valide est ignorée ;
+# - health_url optionnelle (sinon url) ; favicon_url : chemin local /service-icons/… ou URL http(s) ;
+# - un logo tiers se range en public/service-icons/<nom>.local.<ext> : gitignoré, mais synchronisé vers l'hôte.
+
+[[services]]
+id = "wiki"
+name = "Wiki"
+role = "Documentation interne"
+category = "Documentation"
+url = "http://wiki.example.lan:8080"
+health_url = "http://wiki.example.lan:8080/health"
+favicon_url = "/service-icons/book-open.svg"
+
+[[services]]
+id = "notebook"
+name = "Notebook"
+role = "Calcul interactif"
+category = "Outils"
+url = "http://192.0.2.10:8888"
+favicon_url = "/service-icons/trace_viewer.svg"

@@ -1,0 +1,57 @@
+# mcps.example.toml — serveurs MCP sondés par la vue Serveurs MCPs.
+# Lecteur : backend/mcps.py (load_mcps). Copier en mcps.local.toml et adapter.
+# Règles :
+# - state = "deployed" (sonde attendue) ou "declared" (catalogué, jamais démarré : pas d'alerte) ;
+# - transport = "http" (sondé via health_url) ou "stdio" (jamais sondé) ;
+# - health_keys : dépendances lues dans le corps de la sonde ; critical = false rend l'état « dégradé » ;
+# - facts : compteurs lus dans le corps de la sonde.
+
+[[mcps]]
+id = "search-mcp"
+name = "Search MCP"
+purpose = "Recherche plein texte dans une base documentaire."
+host = "server"
+state = "deployed"
+transport = "http"
+url = "http://search.example.lan:8765/mcp"
+health_url = "http://search.example.lan:8765/health"
+notes = [
+  "Exemple : remplacer par vos serveurs.",
+]
+
+[mcps.expect]
+status = "ok"
+
+[[mcps.health_keys]]
+key = "index"
+label = "Index"
+critical = true
+
+[[mcps.health_keys]]
+key = "cache"
+label = "Cache"
+critical = false
+
+[[mcps.facts]]
+key = "documents"
+label = "Documents"
+
+[[mcps.tools]]
+name = "search"
+summary = "Recherche par mots-clés."
+
+[[mcps.tools.params]]
+name = "query"
+type = "string"
+required = true
+description = "Texte recherché."
+
+[[mcps]]
+id = "notes-mcp"
+name = "Notes MCP"
+purpose = "Serveur déclaré, pas encore démarré."
+host = "server"
+state = "declared"
+transport = "http"
+url = "http://192.0.2.10:8766/mcp"
+health_url = "http://192.0.2.10:8766/health"

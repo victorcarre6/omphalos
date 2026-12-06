@@ -1,0 +1,25 @@
+# machines.example.toml — machines du panneau Machines.
+# Lecteur : backend/server.py (load_machines). Copier en machines.local.toml et adapter.
+# Règles :
+# - source = "local" (hôte du conteneur), "relay" (metrics_url du relais) ou "mount" (mount_path absolu) ;
+# - id unique ; une entrée sans address est ignorée.
+
+[[machines]]
+id = "server"
+name = "Server"
+address = "192.0.2.10"
+source = "local"
+
+[[machines]]
+id = "workstation"
+name = "Workstation"
+address = "192.0.2.20"
+source = "relay"
+metrics_url = "http://host.docker.internal:8766/metrics/workstation"
+
+[[machines]]
+id = "nas"
+name = "NAS"
+address = "server:/srv/nas"
+source = "mount"
+mount_path = "/srv/nas"
