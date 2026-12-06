@@ -1,0 +1,48 @@
+/* styles propres à Omphalos, uniquement sur les jetons de theme.css */
+
+/* en-tête collant : du contenu défile dessous, le flou y est permis (désactivé sous 900 px par --glass-blur) */
+.app-header {
+  background: var(--glass-deep);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+}
+
+/* groupe de commandes (navigation, vue TTY) : panneau de verre, l'élément actif devient une pastille posée dessus */
+.glass-group {
+  background: var(--glass-sheen), var(--glass-bg);
+  border: 1px solid;
+  border-color: var(--glass-edge);
+  border-radius: 12px;
+  box-shadow: var(--glass-inset);
+}
+.segment {
+  color: var(--muted);
+  background: transparent;
+  border-color: transparent;
+  border-radius: 8px;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.segment:hover:not(:disabled) {
+  color: var(--ink);
+  background: var(--glass-control-hover);
+  border-color: transparent;
+}
+.segment[data-state="active"],
+.segment[aria-pressed="true"],
+.segment[data-state="active"]:hover:not(:disabled),
+.segment[aria-pressed="true"]:hover:not(:disabled) {
+  color: var(--ink);
+  background: var(--surface);
+  border-color: var(--glass-edge);
+  box-shadow: var(--glass-inset), var(--control-shadow);
+}
+.segment[aria-pressed="true"] {
+  color: var(--status-ok);
+}
+
+/* bouton : verre, le reste (bordure, ombre, survol, appui) vient des règles `button` de theme.css */
+.glass-button {
+  background: var(--glass-sheen), var(--glass-control);
+}

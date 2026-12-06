@@ -1,0 +1,447 @@
+/* Thème « verre et mire » — jetons clair / sombre et fondations d'une nouvelle UI React.
+
+type: react-theme
+tags: [css, design-tokens, glass, wcag, dark-mode]
+dépend: aucune
+contrats:
+- couleurs uniquement en var(--…) ; le thème suit l'attribut data-theme de <html>, posé par ThemeSwitch.jsx
+- importé une seule fois dans main.jsx ; contrast.mjs lit les deux premiers blocs de jetons de ce fichier
+- texte ≥ 4,5:1 et élément non textuel ≥ 3:1 sur couleur composée (verre posé sur la mire), dans les deux thèmes
+points d'adaptation: palette --series-* (revérifiée avec contrast.mjs)
+vérifier: node contrast.mjs theme.css
+generated: claude-code/claude-opus-5-5, 2026-11-28
+
+Copier tel quel dans src/theme.css. Palette validée sur 84 combinaisons par thème, pire cas 4,75:1
+en clair et 4,67:1 en sombre : tout jeton modifié se revérifie avec `node contrast.mjs src/theme.css`
+(références du skill react-boilerplate). */
+@import "@fontsource/ibm-plex-sans/latin-400.css";
+@import "@fontsource/ibm-plex-sans/latin-500.css";
+@import "@fontsource/ibm-plex-sans/latin-600.css";
+
+/* ---------- jetons : thème clair ---------- */
+:root {
+  color-scheme: light;
+  --ground: #edf1f5;
+  --sky: rgba(3, 105, 161, 0.04);
+  --grid-line: rgba(24, 32, 46, 0.045);
+  --ink: #18202e;
+  --muted: #525b70;
+  /* triplet RGB des voiles et filets : encre en clair, blanc en sombre */
+  --tint: 15, 23, 42;
+  --border: rgba(var(--tint), 0.1);
+  --surface: #ffffff;
+  --glass-bg: rgba(255, 255, 255, 0.66);
+  --glass-deep: rgba(255, 255, 255, 0.6);
+  --glass-control: rgba(255, 255, 255, 0.55);
+  --glass-control-hover: rgba(255, 255, 255, 0.85);
+  /* lumière en haut à gauche : bords haut et gauche clairs, bas et droite ombrés */
+  --glass-edge: rgba(255, 255, 255, 0.95) rgba(15, 23, 42, 0.08) rgba(15, 23, 42, 0.12) rgba(255, 255, 255, 0.8);
+  --glass-sheen: linear-gradient(155deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0) 45%);
+  --glass-inset: inset 0 1px 0 rgba(255, 255, 255, 0.9), inset 0 -1px 0 rgba(15, 23, 42, 0.05);
+  --card-shadow: 0 1px 2px rgba(24, 32, 46, 0.06), 0 8px 20px rgba(24, 32, 46, 0.06);
+  --control-shadow: 0 1px 2px rgba(30, 41, 59, 0.06);
+  --sticky-bg: rgba(255, 255, 255, 0.85);
+  --liquid-top: 13%;
+  --liquid-mid: 9%;
+  --liquid-low: 5%;
+  --meniscus: rgba(255, 255, 255, 0.9);
+  /* flou réservé aux petites surfaces : sur un fond statique, il ne change rien aux grandes */
+  --glass-blur: blur(14px) saturate(160%);
+  --liquid: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --accent: #2b3a55;
+  --focus: #0369a1;
+  /* états : texte, pastilles et remplissages de bandes */
+  --status-ok: #336608;
+  --status-warning: #8c4200;
+  --status-critical: #a8201a;
+  --status-info: #4f586b;
+  --status-unknown: #565d6a;
+  /* séries de données (graphiques, légendes, jauges) */
+  --series-1: #336608;
+  --series-2: #03649a;
+  --series-3: #6d3fd0;
+  --series-4: #875000;
+  --chart-grid: #d9dee8;
+  --chart-cursor: #4f586b;
+  --band-label: #ffffff;
+}
+
+/* ---------- jetons : thème sombre ---------- */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #13141c;
+  --sky: rgba(82, 110, 200, 0.1);
+  --grid-line: rgba(255, 255, 255, 0.035);
+  --ink: #c0caf5;
+  --muted: #99a2c6;
+  --tint: 255, 255, 255;
+  --border: rgba(var(--tint), 0.08);
+  --surface: #1c1f2c;
+  --glass-bg: rgba(22, 24, 35, 0.72);
+  --glass-deep: rgba(19, 20, 28, 0.8);
+  --glass-control: rgba(255, 255, 255, 0.02);
+  --glass-control-hover: rgba(255, 255, 255, 0.03);
+  --glass-edge: rgba(255, 255, 255, 0.16) rgba(255, 255, 255, 0.06) rgba(255, 255, 255, 0.03) rgba(255, 255, 255, 0.1);
+  --glass-sheen: linear-gradient(155deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0) 45%);
+  --glass-inset: inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 -1px 0 rgba(0, 0, 0, 0.25);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 20px rgba(0, 0, 0, 0.25);
+  --control-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --sticky-bg: rgba(19, 20, 28, 0.85);
+  --liquid-top: 8%;
+  --liquid-mid: 6%;
+  --liquid-low: 3%;
+  /* reflet discret : plus marqué, il barrerait le texte qu'il croise */
+  --meniscus: rgba(255, 255, 255, 0.08);
+  --accent: #a9b4dd;
+  --focus: #7dcfff;
+  --status-ok: #83bc41;
+  --status-warning: #e0af68;
+  --status-critical: #f7768e;
+  --status-info: #9298aa;
+  --status-unknown: #8e95a5;
+  --series-1: #83bc41;
+  --series-2: #7dcfff;
+  --series-3: #bb9af7;
+  --series-4: #e0af68;
+  --chart-grid: #32374f;
+  --chart-cursor: #c0caf5;
+  --band-label: #13141c;
+}
+
+/* ---------- fondations ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+  background: var(--ground);
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+/* mire fixe : couche composée à part, pas de repeinture au défilement */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(180deg, var(--sky), transparent 50%),
+    repeating-linear-gradient(0deg, var(--grid-line) 0 1px, transparent 1px 24px),
+    repeating-linear-gradient(90deg, var(--grid-line) 0 1px, transparent 1px 24px),
+    var(--ground);
+}
+
+/* typographie : casse de phrase, échelle 11 / 13 / 14 / 22 */
+h1 {
+  margin: 0 0 16px;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+h2 {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.label {
+  margin: 0 0 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+small,
+.muted {
+  font-size: 11px;
+  color: var(--muted);
+}
+.ok {
+  color: var(--status-ok);
+}
+.warning {
+  color: var(--status-warning);
+}
+.error {
+  color: var(--status-critical);
+}
+
+/* coquille : en-tête, barre latérale, zone principale ; chaque zone défile seule sur la mire fixe */
+.shell {
+  display: grid;
+  grid-template: auto minmax(0, 1fr) / 320px minmax(0, 1fr);
+  height: 100vh;
+}
+.shell > header {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 24px;
+  border-bottom: 1px solid var(--border);
+}
+.shell > aside {
+  overflow: auto;
+  padding: 20px 18px;
+  border-right: 1px solid var(--border);
+}
+.shell > main {
+  overflow: auto;
+  padding: 24px;
+}
+.shell > main > * + * {
+  margin-top: 14px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 10px;
+}
+@media (max-width: 900px) {
+  .shell {
+    display: block;
+    height: auto;
+  }
+  .shell > header {
+    flex-direction: column;
+    align-items: start;
+    padding: 16px;
+  }
+  .shell > aside,
+  .shell > main {
+    overflow: visible;
+    padding: 16px;
+    border-right: 0;
+  }
+}
+
+/* barres de structure : verre plus couvrant que les panneaux */
+header,
+aside {
+  background: var(--glass-deep);
+  border-color: var(--border);
+}
+
+/* panneau : verre plat, sans ombre portée */
+.panel {
+  padding: 12px 15px;
+  background: var(--glass-sheen), var(--glass-bg);
+  border: 1px solid;
+  border-color: var(--glass-edge);
+  border-radius: 16px;
+  box-shadow: var(--glass-inset);
+}
+/* carte : objet posé sur la mire, seule surface avec une ombre */
+.card {
+  padding: 10px;
+  background: var(--glass-sheen), var(--glass-bg);
+  border: 1px solid;
+  border-color: var(--glass-edge);
+  border-radius: 14px;
+  box-shadow: var(--glass-inset), var(--card-shadow);
+}
+.card[data-state="critical"] {
+  border-color: color-mix(in srgb, var(--status-critical) 35%, transparent);
+}
+
+/* jauge-récipient : style="--fill: 42%; --series: var(--series-2)" ; sans --fill, récipient vide */
+.gauge {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.gauge > * {
+  position: relative;
+  z-index: 1;
+}
+.gauge::before {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 0;
+  height: var(--fill, 0%);
+  background: linear-gradient(
+    180deg,
+    var(--meniscus) 0 1px,
+    color-mix(in srgb, var(--series, var(--accent)) var(--liquid-top), transparent) 1px,
+    color-mix(in srgb, var(--series, var(--accent)) var(--liquid-mid), transparent) 6px,
+    color-mix(in srgb, var(--series, var(--accent)) var(--liquid-low), transparent)
+  );
+  transition: height 0.9s var(--liquid);
+  pointer-events: none;
+}
+.gauge[data-state="critical"]::before {
+  --series: var(--status-critical);
+}
+
+/* bandeau d'état : data-tone="warning" ou "critical" */
+.banner {
+  padding: 8px 16px;
+  border-radius: 10px;
+  color: var(--status-warning);
+  background: color-mix(in srgb, var(--status-warning) 10%, transparent);
+}
+.banner[data-tone="critical"] {
+  color: var(--status-critical);
+  background: color-mix(in srgb, var(--status-critical) 8%, transparent);
+}
+
+/* contrôles en verre : le survol éclaircit, l'appui enfonce */
+button,
+select,
+input {
+  font: inherit;
+  color: inherit;
+  padding: 8px 12px;
+  background: var(--glass-sheen), var(--glass-control);
+  border: 1px solid;
+  border-color: var(--glass-edge);
+  border-radius: 8px;
+  box-shadow: var(--glass-inset), var(--control-shadow);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  transition:
+    transform 0.35s var(--liquid),
+    background-color 0.2s,
+    border-color 0.2s;
+}
+button {
+  cursor: pointer;
+}
+/* la liste native hérite sinon du fond translucide */
+option {
+  background: var(--surface);
+}
+button:hover:not(:disabled) {
+  border-color: var(--accent);
+  background-color: var(--glass-control-hover);
+}
+button:active:not(:disabled) {
+  transform: scale(0.97);
+  transition-duration: 0.08s;
+}
+button:disabled,
+select:disabled,
+input:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+/* pastille de filtre : aria-pressed, la sélection prend la couleur du texte (style="color: var(--series-n)") */
+.chip {
+  padding: 5px 10px;
+  font-size: 11px;
+  border-radius: 999px;
+}
+.chip[aria-pressed="true"] {
+  border-color: currentColor;
+  background: color-mix(in srgb, currentColor 12%, var(--surface));
+}
+
+/* tableau : en-tête collant en verre, seul endroit où du contenu défile sous le verre */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+th,
+td {
+  padding: 7px 5px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+th {
+  font-weight: 500;
+  color: var(--muted);
+}
+.sticky th {
+  position: sticky;
+  top: 0;
+  background: var(--sticky-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+}
+
+/* bascule clair / sombre : pastille de verre qui glisse sous l'icône du thème actif */
+.theme-switch {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 64px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  line-height: 1;
+}
+.theme-switch > span:not(.theme-knob) {
+  position: relative;
+  color: var(--muted);
+}
+.theme-switch[aria-checked="false"] > span:nth-child(2),
+.theme-switch[aria-checked="true"] > span:nth-child(3) {
+  color: var(--ink);
+}
+.theme-knob {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 26px;
+  height: 24px;
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: var(--glass-inset), var(--control-shadow);
+  transition: transform 0.35s var(--liquid);
+}
+.theme-switch[aria-checked="true"] .theme-knob {
+  transform: translateX(32px);
+}
+/* posée par ThemeSwitch le temps d'appliquer le thème : texte et fonds ne se croisent pas en fondu */
+.theme-switching * {
+  transition: none !important;
+}
+
+/* ---------- replis ---------- */
+/* mobile : pas de flou, le rendu reste translucide */
+@media (max-width: 900px) {
+  :root {
+    --glass-blur: none;
+  }
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root[data-theme] {
+    --glass-control: var(--surface);
+  }
+}
+/* surfaces opaques dans les deux thèmes */
+@media (prefers-reduced-transparency: reduce) {
+  :root[data-theme] {
+    --glass-bg: var(--surface);
+    --glass-deep: var(--surface);
+    --glass-control: var(--surface);
+    --glass-control-hover: var(--surface);
+    --glass-blur: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before {
+    transition: none !important;
+  }
+  button:active:not(:disabled) {
+    transform: none;
+  }
+}
