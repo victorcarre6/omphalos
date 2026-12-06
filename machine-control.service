@@ -1,0 +1,16 @@
+# Unité systemd utilisateur du relais : remplacer /srv/omphalos par le dossier du dépôt sur l'hôte,
+# copier dans ~/.config/systemd/user/, puis systemctl --user enable --now machine-control.
+[Unit]
+Description=Omphalos SSH machine metrics relay
+After=network.target
+
+[Service]
+Type=simple
+EnvironmentFile=/srv/omphalos/.env
+WorkingDirectory=/srv/omphalos
+ExecStart=/srv/omphalos/machine-control.py
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target

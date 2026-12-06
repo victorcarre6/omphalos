@@ -1,0 +1,65 @@
+services:
+  omphalos:
+    build: .
+    image: omphalos:latest
+    container_name: omphalos
+    ports:
+      - "${OMPHALOS_BIND_ADDRESS:-127.0.0.1}:${OMPHALOS_PORT:-3141}:8080"
+    environment:
+      OMPHALOS_HOSTNAME: ${OMPHALOS_HOSTNAME:-}
+      OMPHALOS_PROC_PATH: /host/proc
+      OMPHALOS_HOST_PATH: /host
+      OMPHALOS_MACHINES_CONFIG: /config/machines.toml
+      OMPHALOS_DOCKER_API_URL: http://docker-proxy:2375
+      OMPHALOS_SNAPSHOT_DB: /var/lib/omphalos/state/snapshots.sqlite3
+      OMPHALOS_KIOSK_URL: http://host.docker.internal:8765
+      OMPHALOS_KIOSK_TOKEN: ${OMPHALOS_KIOSK_TOKEN:-}
+      OMPHALOS_MACHINE_TOKEN: ${OMPHALOS_KIOSK_TOKEN:-}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./config/services.local.toml:/config/services.toml:ro
+      - ./config/machines.local.toml:/config/machines.toml:ro
+      - ./config/mcps.local.toml:/config/mcps.toml:ro
+      - /proc:/host/proc:ro
+      - /:/host:ro
+      - snapshots:/var/lib/omphalos
+    restart: unless-stopped
+    depends_on:
+      - docker-proxy
+    networks:
+      - default
+      - docker-api
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8080/api/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    security_opt:
+      - no-new-privileges:true
+    read_only: true
+    tmpfs:
+      - /tmp:size=8m
+
+  docker-proxy:
+    image: ghcr.io/tecnativa/docker-socket-proxy:v0.4.2
+    container_name: omphalos-docker-proxy
+    environment:
+      CONTAINERS: "1"
+      POST: "0"
+      LOG_LEVEL: warning
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - docker-api
+
+networks:
+  docker-api:
+    internal: true
+
+volumes:
+  snapshots:
