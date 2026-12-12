@@ -10,7 +10,7 @@ from backend.remote_metrics import _enrich_nvidia_gpus, collect_remote, normaliz
 class RemoteMetricsTests(unittest.TestCase):
     def test_normalizes_fastfetch_modules(self) -> None:
         payload = [
-            {"type": "Title", "result": {"hostName": "nyx"}},
+            {"type": "Title", "result": {"hostName": "workstation"}},
             {"type": "OS", "result": {"prettyName": "Arch Linux"}},
             {"type": "Kernel", "result": {"release": "7.1", "architecture": "x86_64"}},
             {"type": "Uptime", "result": {"uptime": 12_000}},
@@ -26,7 +26,7 @@ class RemoteMetricsTests(unittest.TestCase):
 
         metrics = normalize_fastfetch(payload)
 
-        self.assertEqual(metrics["system"]["hostname"], "nyx")
+        self.assertEqual(metrics["system"]["hostname"], "workstation")
         self.assertEqual(metrics["system"]["uptime_seconds"], 12)
         self.assertEqual(metrics["cpu"]["usage_percent"], 20.0)
         self.assertEqual(metrics["memory"]["usage_percent"], 25.0)
@@ -43,6 +43,20 @@ class RemoteMetricsTests(unittest.TestCase):
         self.assertEqual(command[:5], ["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=4"])
         self.assertEqual(command[5], "workstation")
         self.assertEqual(run.call_args.kwargs["timeout"], 12)
+        self.assertEqual(run.call_count, 1)
+
+    def test_collect_remote_reads_nvidia_smi_when_fastfetch_sees_nvidia(self) -> None:
+        fastfetch = unittest.mock.MagicMock()
+        fastfetch.stdout = b'[{"type": "GPU", "result": [{"vendor": "NVIDIA", "name": "RTX"}]}]'
+        nvidia = unittest.mock.MagicMock()
+        nvidia.stdout = b"0, 11, 16303, 909\n"
+
+        with patch("backend.remote_metrics.subprocess.run", side_effect=[fastfetch, nvidia]) as run:
+            metrics = collect_remote("workstation")
+
+        self.assertEqual(run.call_count, 2)
+        self.assertEqual(run.call_args.args[0][6], "nvidia-smi")
+        self.assertEqual(metrics["gpus"][0]["utilization_percent"], 11)
 
     def test_enriches_nvidia_usage_and_memory(self) -> None:
         metrics = {

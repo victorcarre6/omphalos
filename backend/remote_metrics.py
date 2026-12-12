@@ -209,8 +209,9 @@ def collect_remote(host: str) -> dict[str, Any]:
 
     metrics = normalize_fastfetch(payload)
 
-    # fastfetch n'expose pas les compteurs des cartes NVIDIA de Nyx
-    if host == "nyx":
+    # fastfetch n'expose pas les compteurs des cartes NVIDIA
+    has_nvidia = any(gpu["vendor"].lower() == "nvidia" for gpu in metrics["gpus"])
+    if has_nvidia:
         nvidia_command = [
             "ssh",
             "-o", "BatchMode=yes",
