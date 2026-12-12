@@ -9,7 +9,6 @@ contrats:
 - une surface nouvelle ajoute sa combinaison ici
 points d'adaptation: aucun
 vérifier: node contrast.mjs theme.css
-generated: claude-code/claude-opus-5-5, 2026-11-28
 
 Usage : node contrast.mjs src/theme.css (sans argument, lit src/theme.css).
 */

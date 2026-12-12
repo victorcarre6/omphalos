@@ -9,7 +9,6 @@ contrats:
 - bascule sans transition (classe theme-switching) ; stockage navigateur indisponible toléré
 points d'adaptation: KEY (clé propre au projet)
 vérifier: esbuild ThemeSwitch.jsx --loader:.jsx=jsx
-generated: claude-code/claude-opus-5-5, 2026-11-28
 */
 import { useState } from "react";
 

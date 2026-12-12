@@ -9,7 +9,6 @@ contrats:
 - texte ≥ 4,5:1 et élément non textuel ≥ 3:1 sur couleur composée (verre posé sur la mire), dans les deux thèmes
 points d'adaptation: palette --series-* (revérifiée avec contrast.mjs)
 vérifier: node contrast.mjs theme.css
-generated: claude-code/claude-opus-5-5, 2026-11-28
 
 Copier tel quel dans src/theme.css. Palette validée sur 84 combinaisons par thème, pire cas 4,75:1
 en clair et 4,67:1 en sombre : tout jeton modifié se revérifie avec `node contrast.mjs src/theme.css`
